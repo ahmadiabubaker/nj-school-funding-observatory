@@ -97,6 +97,117 @@ def county_map() -> dict[str, int]:
     return mapping
 
 
+_IDENTITY_REFERENCE_CACHE: Optional[tuple[set[str], dict[str, str]]] = None
+
+_DISTRICT_SHEET_ENROLLMENT_YEARS = (
+    "2019-20", "2020-21", "2021-22", "2022-23", "2023-24", "2024-25",
+)
+_SCHOOL_LEVEL_ENROLLMENT_YEARS = ("2015-16", "2016-17", "2017-18", "2018-19")
+
+
+def _add_identity_rows(rows, co_idx, dist_idx, known_regular, charter_by_number):
+    for row in rows:
+        co_val = row[co_idx] if co_idx < len(row) else None
+        if not co_val or not str(co_val).strip().isdigit():
+            continue
+        co = int(co_val)
+        try:
+            dist = int(row[dist_idx]) if dist_idx < len(row) else None
+        except (TypeError, ValueError):
+            continue
+        if dist is None:
+            continue
+        padded = f"{dist:04d}"
+        code = f"{co:02d}-{padded}"
+        if co == 80:
+            charter_by_number[padded] = code
+        else:
+            known_regular.add(code)
+
+
+def district_identity_reference() -> tuple[set[str], dict[str, str]]:
+    """Known regular district codes (county 01-41) and a charter-number ->
+    true-code map (county 80), built by UNIONING every available enrollment
+    year (2015-16 through 2024-25), not just the latest one.
+
+    Every TGES audited spending detail workbook checked for FY2016 through
+    FY2024 lists charter schools under their geographic HOST county (e.g.
+    "Camden") rather than the charter pseudo-county 80 used by enrollment,
+    aid and SPR. Deriving a district code from (host county, district
+    number) there produces a code that was never a real district -- e.g.
+    "07-6067" for a Camden-hosted charter whose actual identity everywhere
+    else is "80-6067" -- so its spending data would silently fail to join to
+    that charter's own enrollment/aid/outcome rows, parked instead under a
+    bogus Camden County entry. resolve_district_code() below detects and
+    redirects this specific, confirmed pattern; aid files checked for the
+    same years showed zero such rows (consistent with the separately
+    documented finding that charter aid is not in these files at all).
+
+    A single reference year is NOT enough: a charter that closed before
+    2024-25 (confirmed case: "Kingdom Cs Of Leadership", district 6067,
+    last seen in FY2018/FY2019 spending data) does not appear in the 2024-25
+    master at all, so a 2024-25-only charter map would fail to redirect its
+    older rows. Unioning every enrollment year closes that gap for any
+    charter that was open at some point between 2015-16 and 2024-25.
+    Cached at module level -- this is called once per loader process, not
+    once per row."""
+    global _IDENTITY_REFERENCE_CACHE
+    if _IDENTITY_REFERENCE_CACHE is not None:
+        return _IDENTITY_REFERENCE_CACHE
+
+    from scripts.audit_coverage import find_header, col  # generic header finder, proven against these files
+
+    known_regular: set[str] = set()
+    charter_by_number: dict[str, str] = {}
+
+    for year in _DISTRICT_SHEET_ENROLLMENT_YEARS:
+        path = next((RAW / "enrollment" / year / "files").glob("*.xlsx"))
+        wb = load_workbook(path, read_only=True, data_only=True)
+        ws = wb["District"]
+        rows = list(ws.iter_rows(min_row=4, values_only=True))
+        wb.close()
+        _add_identity_rows(rows, 0, 2, known_regular, charter_by_number)
+
+    for year in _SCHOOL_LEVEL_ENROLLMENT_YEARS:
+        path = next((RAW / "enrollment" / year / "files").glob("*.xlsx"))
+        wb = load_workbook(path, read_only=True, data_only=True)
+        ws = wb[wb.sheetnames[0]]
+        first_rows = list(ws.iter_rows(max_row=4, values_only=True))
+        header_row, names = find_header(first_rows, ("county", "dist"))
+        ci = col(names, "countyid", "county_id")
+        di = col(names, "distid", "dist_id")
+        rows = list(ws.iter_rows(min_row=header_row + 1, values_only=True))
+        wb.close()
+        _add_identity_rows(rows, ci, di, known_regular, charter_by_number)
+
+    _IDENTITY_REFERENCE_CACHE = (known_regular, charter_by_number)
+    return _IDENTITY_REFERENCE_CACHE
+
+
+def resolve_district_code(
+    county: object, district: object,
+    known_regular: set[str], charter_by_number: dict[str, str],
+) -> tuple[Optional[str], bool]:
+    """Resolve a (county, district-number) pair to a district code, applying
+    the charter host-county redirect documented on district_identity_reference()
+    above. Returns (resolved_code, was_redirected) -- was_redirected is True
+    only when the primary geo-derived key was NOT a known regular district
+    and the district number matched a known charter, so callers can count
+    and report every redirect rather than have it happen invisibly."""
+    primary = key(county, district)
+    if primary is None:
+        return None, False
+    if primary in known_regular or primary.startswith("80-"):
+        return primary, False
+    try:
+        padded = f"{int(district):04d}"
+    except (TypeError, ValueError):
+        return primary, False
+    if padded in charter_by_number:
+        return charter_by_number[padded], True
+    return primary, False
+
+
 _PCT_RE = re.compile(r"^\s*([0-9]+(?:\.[0-9]+)?)\s*%?\s*$")
 
 

@@ -61,6 +61,32 @@ docker exec -i njfo_db psql -U njfo -d njfo -c "DROP SCHEMA public CASCADE; CREA
 ./.venv/Scripts/python.exe scripts/run_recent_slice.py
 ```
 
+## Full historical load (every available year)
+
+```bash
+docker compose up -d
+# wait for health, as above
+
+./.venv/Scripts/python.exe scripts/run_full_load.py
+```
+
+`scripts/run_full_load.py` runs migrations, every recent-slice loader, every
+historical loader (`load_enrollment_historical.py`, `load_aid_historical.py`,
+`load_spending_historical.py`, `load_spr_historical.py` — enrollment and aid
+2015-16 through 2024-25, spending 2015-16 through 2023-24, SPR 2018-19 and
+2021-22 through 2024-25), the draft district-type classifier, and full
+validation (`scripts/validation/validate_full_load.py`, which writes
+`data/audit/full_load_validation.json`). This is the one to run before citing
+any multi-year number; `run_recent_slice.py` stays as the fast single-year
+path for quick iteration.
+
+To reset and rebuild the full history from a clean schema:
+
+```bash
+docker exec -i njfo_db psql -U njfo -d njfo -c "DROP SCHEMA public CASCADE; CREATE SCHEMA public;"
+./.venv/Scripts/python.exe scripts/run_full_load.py
+```
+
 ## Expected row counts after the first vertical slice
 
 Verified 2026-11-27 against the live database (see
@@ -79,6 +105,35 @@ Zero duplicate keys on every unique constraint checked. Aid-category sums
 independently re-derived from the source workbook match the database for
 578/578 districts, within $1.
 
+## Expected row counts after the full historical load
+
+Verified 2026-11-27 against a clean `docker compose down -v` rebuild (see
+`data/audit/full_load_validation.json` for the full report):
+
+| Table | Years | Rows |
+| --- | --- | --- |
+| `district` (all districts ever seen) | — | 709 |
+| `enrollment` | FY2016-FY2025 (school_year 2016-2025) | 666-675/year |
+| `state_aid` (districts with a record) | FY2016-FY2025 | 577-596/year (5,202-8,078 category cells/year) |
+| `spending` | FY2016-FY2024 | 670-675/year |
+| `assessment_math_grade` | 2019, 2022, 2023, 2024, 2025 | 3,289-3,312/year |
+
+Zero duplicate keys on every table. Every aid, spending, and 2019-20+
+enrollment year reconciles with zero mismatches against an independent
+re-read of its source workbook (not just a second database query). The
+2015-16 through 2018-19 enrollment years are not independently re-verified
+by this validator (see `enrollment_school_level_years_not_independently_reverified`
+in its JSON output) — they reuse the already-proven generic parser from
+`scripts/audit_coverage.py`.
+
+Every TGES spending workbook checked (all 9 fiscal years) lists charter
+schools under their geographic host county rather than the charter
+pseudo-county 80 used elsewhere; `scripts/loaders/common.py`'s
+`resolve_district_code()` redirects those rows (83-89/year, 698 total across
+FY2016-FY2023, plus 86 in FY2024) to the charter's real code rather than
+silently creating a bogus regular-county entry. See `docs/decisions.md` for
+how this was found.
+
 ## Run the four required saved SQL queries
 
 ```bash
@@ -88,10 +143,11 @@ docker exec -i njfo_db psql -U njfo -d njfo -f /dev/stdin < db/queries/03_cohort
 docker exec -i njfo_db psql -U njfo -d njfo -f /dev/stdin < db/queries/04_aid_enrollment_full_outer.sql
 ```
 
-Saved output from the last run is under `data/audit/query_output/`. Query 2
-(LAG/RANK year-over-year) correctly returns 0 rows today: only fiscal_year
-2025 is loaded so far, so no district has a prior year yet. The file explains
-this and includes a direct sanity check of the underlying view.
+Saved output from the last run is under `data/audit/query_output/`, against
+the full historical load. Query 2 (LAG/RANK year-over-year) shows real
+changes now that multiple aid years are loaded (e.g. district `07-0680`
+FY2017: $31,317.52 vs. $30,110.57 the prior year, ranked #1 statewide that
+year).
 
 ## Entity-relationship diagram
 
@@ -101,12 +157,23 @@ viewers).
 ## Validate
 
 ```bash
-./.venv/Scripts/python.exe scripts/validation/validate_recent_slice.py
+./.venv/Scripts/python.exe scripts/validation/validate_recent_slice.py   # fast path, 2024-25/FY2025 only
+./.venv/Scripts/python.exe scripts/validation/validate_full_load.py     # full history
 ```
 
-Writes `data/audit/recent_slice_validation.json`: row counts, duplicate-key
-checks, suppression-reason counts, an independent aid-category sum check
-against the source workbook, and three hand-traced districts.
+The recent-slice validator writes `data/audit/recent_slice_validation.json`:
+row counts, duplicate-key checks, suppression-reason counts, an independent
+aid-category sum check against the source workbook, and three hand-traced
+districts.
+
+The full-load validator writes `data/audit/full_load_validation.json`: row
+counts and duplicate keys by year, suppression counts by year, unmatched
+district keys for every enrollment/aid year pair, independent source-total
+reconciliation for every loaded aid/spending year and the District-sheet
+enrollment years, a `v_district_year` one-row-per-district-year check, the
+canonical-aid-version ambiguity check, and a NULL-ranking sanity check on
+`v_aid_year_over_year`. Both exit 1 and print every failure if any contract
+is violated.
 
 ## API and frontend
 

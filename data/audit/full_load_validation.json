@@ -1,0 +1,325 @@
+{
+  "row_counts_by_year": {
+    "enrollment": {
+      "2016": 675,
+      "2017": 674,
+      "2018": 675,
+      "2019": 672,
+      "2020": 672,
+      "2021": 670,
+      "2022": 670,
+      "2023": 669,
+      "2024": 667,
+      "2025": 666
+    },
+    "district_demographic": {
+      "2019": 671,
+      "2022": 669,
+      "2023": 667,
+      "2024": 667,
+      "2025": 666
+    },
+    "state_aid_cells": {
+      "2016": 7152,
+      "2017": 8078,
+      "2018": 7501,
+      "2019": 4039,
+      "2020": 4616,
+      "2021": 4616,
+      "2022": 5193,
+      "2023": 5193,
+      "2024": 5193,
+      "2025": 5202
+    },
+    "state_aid_districts": {
+      "2016": 596,
+      "2017": 577,
+      "2018": 577,
+      "2019": 577,
+      "2020": 577,
+      "2021": 577,
+      "2022": 577,
+      "2023": 577,
+      "2024": 577,
+      "2025": 578
+    },
+    "spending": {
+      "2016": 674,
+      "2017": 672,
+      "2018": 675,
+      "2019": 673,
+      "2020": 673,
+      "2021": 672,
+      "2022": 674,
+      "2023": 670,
+      "2024": 670
+    },
+    "assessment_math_grade": {
+      "2019": 3289,
+      "2022": 3312,
+      "2023": 3309,
+      "2024": 3309,
+      "2025": 3312
+    }
+  },
+  "district_total": 709,
+  "charter_rows_present_by_table": {
+    "state_aid_fiscal_years": {},
+    "spending_fiscal_years": {
+      "2016": 89,
+      "2017": 88,
+      "2018": 89,
+      "2019": 88,
+      "2020": 87,
+      "2021": 87,
+      "2022": 87,
+      "2023": 83,
+      "2024": 85
+    }
+  },
+  "duplicate_keys": {
+    "enrollment": 0,
+    "district_demographic": 0,
+    "state_aid": 0,
+    "spending": 0,
+    "assessment_math_grade": 0
+  },
+  "suppression_by_year": {
+    "2025": {
+      "<10%": 223,
+      "Fewer than 10 testers": 70
+    },
+    "2019": {
+      "*": 168,
+      "10": 20,
+      "N": 19
+    },
+    "2022": {
+      "*": 474,
+      "10": 37
+    },
+    "2023": {
+      "*": 391,
+      "10": 34
+    },
+    "2024": {
+      "*": 319,
+      "10": 39
+    }
+  },
+  "canonical_aid_version_check": {
+    "ambiguous_fiscal_years": []
+  },
+  "null_aid_ranked_first": [],
+  "v_district_year_duplicate_rows": [],
+  "unmatched_keys_enrollment_vs_aid": {
+    "2016": {
+      "aid_only_count": 16,
+      "enrollment_only_count": 95,
+      "total_count": 111
+    },
+    "2017": {
+      "aid_only_count": 15,
+      "enrollment_only_count": 112,
+      "total_count": 127
+    },
+    "2018": {
+      "aid_only_count": 15,
+      "enrollment_only_count": 113,
+      "total_count": 128
+    },
+    "2019": {
+      "aid_only_count": 15,
+      "enrollment_only_count": 110,
+      "total_count": 125
+    },
+    "2020": {
+      "aid_only_count": 15,
+      "enrollment_only_count": 110,
+      "total_count": 125
+    },
+    "2021": {
+      "aid_only_count": 16,
+      "enrollment_only_count": 109,
+      "total_count": 125
+    },
+    "2022": {
+      "aid_only_count": 16,
+      "enrollment_only_count": 109,
+      "total_count": 125
+    },
+    "2023": {
+      "aid_only_count": 16,
+      "enrollment_only_count": 108,
+      "total_count": 124
+    },
+    "2024": {
+      "aid_only_count": 16,
+      "enrollment_only_count": 106,
+      "total_count": 122
+    },
+    "2025": {
+      "aid_only_count": 20,
+      "enrollment_only_count": 108,
+      "total_count": 128
+    }
+  },
+  "aid_reconciliation_by_year": {
+    "2024-25": {
+      "fiscal_year": 2025,
+      "districts_checked": 578,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2015-16": {
+      "fiscal_year": 2016,
+      "districts_checked": 596,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2016-17": {
+      "fiscal_year": 2017,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2017-18": {
+      "fiscal_year": 2018,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2018-19": {
+      "fiscal_year": 2019,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2019-20": {
+      "fiscal_year": 2020,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2020-21": {
+      "fiscal_year": 2021,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2021-22": {
+      "fiscal_year": 2022,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2022-23": {
+      "fiscal_year": 2023,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2023-24": {
+      "fiscal_year": 2024,
+      "districts_checked": 577,
+      "mismatch_count": 0,
+      "mismatches": []
+    }
+  },
+  "spending_reconciliation_by_year": {
+    "2023-24": {
+      "fiscal_year": 2024,
+      "districts_checked": 670,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2015-16": {
+      "fiscal_year": 2016,
+      "districts_checked": 674,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2016-17": {
+      "fiscal_year": 2017,
+      "districts_checked": 672,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2017-18": {
+      "fiscal_year": 2018,
+      "districts_checked": 675,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2018-19": {
+      "fiscal_year": 2019,
+      "districts_checked": 673,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2019-20": {
+      "fiscal_year": 2020,
+      "districts_checked": 673,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2020-21": {
+      "fiscal_year": 2021,
+      "districts_checked": 672,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2021-22": {
+      "fiscal_year": 2022,
+      "districts_checked": 674,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2022-23": {
+      "fiscal_year": 2023,
+      "districts_checked": 670,
+      "mismatch_count": 0,
+      "mismatches": []
+    }
+  },
+  "enrollment_reconciliation_by_year": {
+    "2019-20": {
+      "school_year": 2020,
+      "districts_checked": 672,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2020-21": {
+      "school_year": 2021,
+      "districts_checked": 670,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2021-22": {
+      "school_year": 2022,
+      "districts_checked": 670,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2022-23": {
+      "school_year": 2023,
+      "districts_checked": 669,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "2023-24": {
+      "school_year": 2024,
+      "districts_checked": 667,
+      "mismatch_count": 0,
+      "mismatches": []
+    }
+  },
+  "enrollment_school_level_years_not_independently_reverified": [
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19"
+  ],
+  "validation_passed": true,
+  "failures": []
+}

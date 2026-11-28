@@ -4,6 +4,12 @@ Category columns are indices 4..12 (9 categories) in this workbook; index 13
 is the FY25 K-12 Aid total. Reported zeros are preserved as rows with
 is_reported_zero = TRUE (the audit found no blank cells in these slots, so a
 zero in this workbook is a reported zero, not a stand-in for missing).
+
+Uses the shared resolve_district_code() (not raw key()) for consistency
+with the spending loaders, which found charters mis-filed under their host
+county in every TGES file checked; this workbook has zero county-80 rows at
+all (confirmed separately -- charter aid is not in this file), so the
+resolver is a no-op redirect count here, kept for defense in depth.
 """
 
 from __future__ import annotations
@@ -17,7 +23,8 @@ from openpyxl import load_workbook
 
 from scripts.loaders.common import (
     connect, register_source_file, start_load_run, finish_load_run,
-    upsert_district, county_map, key, num, RAW,
+    upsert_district, county_map, district_identity_reference, resolve_district_code,
+    num, RAW,
 )
 
 FISCAL_YEAR = 2025
@@ -29,6 +36,7 @@ CATEGORY_START, CATEGORY_STOP, TOTAL_INDEX = 4, 13, 13
 
 def main() -> int:
     counties = county_map()
+    known_regular, charter_by_number = district_identity_reference()
     conn = connect()
     try:
         source_file_id = register_source_file(
@@ -69,6 +77,7 @@ def main() -> int:
         )
 
         rows_read = rows_selected = rows_rejected = rows_loaded = 0
+        redirected_count = 0
         for row in ws.iter_rows(min_row=HEADER_ROW + 1, values_only=True):
             rows_read += 1
             county_name, district_num = row[0], row[1]
@@ -76,14 +85,17 @@ def main() -> int:
             if county_code is None:
                 county_code_norm = __import__("re").sub("[^a-z0-9]", "", str(county_name or "").lower())
                 county_code = counties.get(county_code_norm)
-            district_code = key(county_code, district_num)
+            district_code, redirected = resolve_district_code(
+                county_code, district_num, known_regular, charter_by_number)
             if district_code is None:
                 rows_rejected += 1
                 continue
             rows_selected += 1
+            redirected_count += redirected
             district_name = row[2]
-            upsert_district(conn, district_code, district_name, f"{county_code:02d}",
-                             county_name, source_file_id)
+            if not redirected:
+                upsert_district(conn, district_code, district_name, f"{county_code:02d}",
+                                 county_name, source_file_id)
 
             for offset, label in enumerate(category_labels):
                 amount = num(row[CATEGORY_START + offset])
@@ -111,7 +123,8 @@ def main() -> int:
         finish_load_run(conn, load_run_id, rows_read, rows_selected, rows_rejected, rows_loaded)
         conn.commit()
         print(f"state_aid FY{FISCAL_YEAR}: read={rows_read} districts_selected={rows_selected} "
-              f"category_cells_rejected={rows_rejected} category_cells_loaded={rows_loaded}")
+              f"category_cells_rejected={rows_rejected} category_cells_loaded={rows_loaded} "
+              f"charter_host_county_redirects={redirected_count}")
         return 0
     except Exception:
         conn.rollback()

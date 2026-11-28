@@ -92,7 +92,11 @@ SELECT
     aid_per_pupil,
     LAG(aid_per_pupil) OVER (PARTITION BY district_code ORDER BY school_year) AS prior_year_aid_per_pupil,
     aid_per_pupil - LAG(aid_per_pupil) OVER (PARTITION BY district_code ORDER BY school_year) AS aid_per_pupil_change,
-    RANK() OVER (PARTITION BY school_year ORDER BY aid_per_pupil DESC) AS aid_per_pupil_rank_in_year
+    -- Postgres defaults to NULLS FIRST for DESC ordering, which would rank
+    -- a district with no aid record (NULL aid_per_pupil) as rank 1 --
+    -- appearing to have the HIGHEST aid per pupil in the state. NULLS LAST
+    -- makes the absence of a record sort last regardless of direction.
+    RANK() OVER (PARTITION BY school_year ORDER BY aid_per_pupil DESC NULLS LAST) AS aid_per_pupil_rank_in_year
 FROM v_aid_per_pupil;
 
 -- Peer summary: county/year aid-per-pupil distribution, for comparison
