@@ -1,0 +1,12 @@
+# Published source workbooks and derived datasets are tracked in data/manifest.csv.
+data/raw/
+data/interim/
+
+# Local tooling and generated files.
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+tmp/
+_git_init_backup/

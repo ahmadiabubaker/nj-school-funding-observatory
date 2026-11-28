@@ -1,0 +1,41 @@
+# Copy-ready prompt for an independent AI review
+
+I need an **independent, critical review** of a two-person Rutgers CS 210 final-project plan. Act simultaneously as a senior data scientist, data engineer, cloud architect, and skeptical course grader. Do not agree with the plan by default. Identify hidden assumptions, overstated claims, scope risks, statistical errors, and deployment problems. Then propose precise improvements that preserve the project's purpose. Azure for Students is not working for our group and is no longer the deployment path.
+
+I will attach three files:
+
+1. `NJ_School_Funding_Proposal_AA_SE (1).pdf` — the two-page proposal already submitted. Treat it as the committed scope, except that the interim/final reports may document justified changes.
+2. `docs/project_plan.md` — the plan you are evaluating.
+3. `docs/data_evaluation.md` — a local audit of the downloaded source files. Treat its measured counts as audit results, but inspect the methods and question them where appropriate.
+
+If you cannot read an attachment, say which one and evaluate only what is available. Do not invent data, prices, test results, model performance, official formula parameters, or source coverage. Distinguish **verified**, **inferred**, and **needs verification**. For current hosting or NJDOE facts, check primary official sources and provide direct links with access dates. Do not assume a free tier has unlimited storage, traffic, uptime, or lifetime.
+
+## Assignment and deadline
+
+- Today is November 27, 2026. Interim report and supporting code/schema ZIP are due November 30. Final 6–8-page report, project ZIP, and README are due December 8. Each student separately submits an individual contribution/peer-assessment PDF.
+- Interim rubric: implementation progress 6/20; SQL schema/progress 5/20; code/data processing 5/20; changes/challenges/plan 4/20. A revised proposal alone earns little credit.
+- Final group rubric (70): problem/course relevance 7; SQL 14; data science/visualization 14; ML 14; results/evaluation 10.5; report/documentation 7; scope/completeness 3.5. Individual contribution assessment is another 30 points per student.
+- Group: Abubaker Ahmadi leads database/ingestion; Sohaila Elkhateeb leads analysis/visualization/modeling; both share validation/testing/writing. Recommend changes if this division is unrealistic, but do not falsely assign completed work.
+
+## Project and known data
+
+The New Jersey School Funding Observatory joins NJDOE aid, enrollment, audited spending, and School Performance Report data in PostgreSQL; analyzes district resources and NJSLA math outcomes; forms K-means peer groups; compares Ridge regression, a decision tree, and a random forest against training-mean and student-need-only baselines; and presents a React/FastAPI dashboard with map, profiles, peer comparisons, and a funding scenario tool. LightGBM may be added as a fourth model and documented as a change after the submitted proposal. The simulator must be clearly labeled: if the needed local-share and same-fiscal-year formula inputs cannot reproduce published equalization aid, use adequacy-budget sensitivity rather than claiming official aid forecasts.
+
+The current local audit found ten years of enrollment and aid, audited spending through 2023–24, and district math workbooks for 2018–19 and 2021–22 through 2024–25; 2020/2021 spring outcomes are absent. All 56,783 audited aid-category cells reconciled to published aid totals, including zeros. Preliminary model joins have about 500 districts/year with the proposed fields; the strict 2025 cohort with every reported math grade numeric has 351, while a partial-grade cohort has 505. Old enrollment files contain subtotal rows; the 2024–25 SPR workbook contains historical rows, so loaders must filter the intended year. District types and code changes need explicit treatment. A 2019-vs-2022 comparison suggests a broadly similar test construct but cannot prove full comparability. The planned split is train 2019/2022/2023, tune 2024, test 2025 once, with a 2019-exclusion sensitivity analysis.
+
+The intended public deployment is a Render static site for React, a Render free web service for FastAPI, and Neon free PostgreSQL. This is a proposed path, not an already functioning deployment. The local Docker/PostgreSQL build is the reproducibility path. Azure for Students is not working for us; do not spend the critical project days troubleshooting it. Neon advertises a 1 GB database limit; the actual normalized database size has not yet been measured.
+
+## Your review tasks
+
+1. **Grade the plan as written before changing it.** Give a 0–10 readiness score, with 2–4 sentences explaining the score. Estimate how convincingly the planned evidence could meet each interim and final rubric category. Do not imply unbuilt components already exist.
+2. **Find blockers and bad assumptions.** Label each P0 (could derail deadline or invalidate results), P1 (material quality risk), or P2 (polish). Cite the exact plan section and the evidence or reasoning. Prioritize no more than ten major findings.
+3. **Audit the scientific design.** Challenge the unit of analysis, outcome construction from rounded grade percentages, suppression/selection bias, district-type eligibility, fiscal-year alignment, publication timing and temporal leakage, 2019 comparability, sample size, missing-data policy, pre/post-pandemic shift, K-means feature choice, LightGBM overfitting, hyperparameter selection on one validation year, baselines, confidence intervals, subgroup error, residual interpretation, and any causal-sounding claims. Propose a defensible primary analysis plus sensitivity checks that fit the deadline.
+4. **Audit the SQL/data engineering design.** Check table grains, keys, provenance, raw-to-stage-to-core lineage, idempotent loads, district crosswalk policy, zero vs missing aid categories, total reconciliation, data dictionary, source versions, fiscal/school-year mapping, reproducibility from an empty database, named SQL queries that demonstrate course topics, and whether the interim ZIP has meaningful executable code.
+5. **Audit the simulator.** Is there a matched fiscal-year baseline with the necessary formula weights, student counts, wealth/local share, and published equalization aid? Flag any mixing of FY2025 district records, FY2026 adequacy guidance, and FY2027 base amounts. Specify a validation gate and a scientifically honest fallback that still answers a useful question.
+6. **Audit Render/Neon deployment with current official documentation.** Check free-tier limits, the Render API cold start, Neon storage/compute limits and scale-to-zero behavior, cross-provider database latency/traffic, TLS and credentials, CORS, CI/CD, database loading, `pg_dump` backup, public demo longevity, and a local-only fallback. Compare Render's expiring free PostgreSQL as a temporary alternative. Recommend the simplest robust class-demo architecture; do not add Kubernetes or unnecessary services. Do not make Azure a dependency.
+7. **Audit the timeline.** Is Nov 30's real-data SQL vertical slice realistic? Which tasks are on the critical path and which can happen in parallel? Identify the earliest demo deploy date and exact acceptance checks. Give a day-by-day plan through Dec 8 with stop/cut rules and time reserved for the reports and individual PDFs.
+8. **Make improvements concrete.** Provide a prioritized change list with exact sections to edit, replacement wording or new headings where useful, and explicit acceptance criteria. Preserve the submitted proposal's main promises; describe deviations as changes for the interim/final report rather than silently rewriting history.
+
+## Output format
+
+Use these headings: **Readiness verdict; Rubric coverage; P0/P1/P2 findings; Scientific design; Data/SQL design; Simulator; Render/Neon deployment; Revised day-by-day critical path; Exact plan edits; Questions requiring the students' input.** Include one compact architecture diagram or table if it clarifies deployment. Finish with a clear **minimum defensible final deliverable** and **stronger version if time permits**. Ask at most three questions, and only after doing the independent analysis possible from the attachments. Be direct and critical; do not flatter the plan or pad the answer with generic best practices.

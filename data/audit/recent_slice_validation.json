@@ -1,0 +1,106 @@
+{
+  "row_counts": {
+    "district": 771,
+    "enrollment_2025": 666,
+    "district_demographic_2025": 666,
+    "state_aid_fy2025_cells": 5202,
+    "state_aid_fy2025_districts": 578,
+    "spending_fy2024": 670,
+    "assessment_math_grade_2025": 3312
+  },
+  "duplicate_keys": {
+    "enrollment": 0,
+    "state_aid": 0,
+    "assessment_math_grade": 0
+  },
+  "null_and_suppression": {
+    "assessment_math_grade_2025_null_parsed_rate": 293,
+    "assessment_math_grade_2025_suppression_reasons": {
+      "<10%": 223,
+      "Fewer than 10 testers": 70
+    }
+  },
+  "canonical_aid_version_check": {
+    "ambiguous_fiscal_years": []
+  },
+  "aid_category_sum_check": {
+    "districts_checked": 578,
+    "mismatches": [],
+    "mismatch_count": 0
+  },
+  "hand_traced_districts": {
+    "01-0010": {
+      "district": [
+        "Absecon Public Schools District",
+        "Atlantic",
+        "regular_operating"
+      ],
+      "enrollment_2025": {
+        "db": 910.0,
+        "source": 910.0,
+        "match": true
+      },
+      "total_aid_fy2025": {
+        "db": 7311844.0,
+        "source": 7311844.0,
+        "match": true
+      },
+      "spending_fy2024": {
+        "db": 26470.0,
+        "source": 26470.0,
+        "match": true
+      }
+    },
+    "01-0110": {
+      "district": [
+        "Atlantic City School District",
+        "Atlantic",
+        "regular_operating"
+      ],
+      "enrollment_2025": {
+        "db": 6410.0,
+        "source": 6410.0,
+        "match": true
+      },
+      "total_aid_fy2025": {
+        "db": 124586295.0,
+        "source": 124586295.0,
+        "match": true
+      },
+      "spending_fy2024": {
+        "db": 38490.0,
+        "source": 38490.0,
+        "match": true
+      }
+    },
+    "03-0040": {
+      "district": [
+        "Allendale Public School District",
+        "Bergen",
+        "regular_operating"
+      ],
+      "enrollment_2025": {
+        "db": 850.0,
+        "source": 850.0,
+        "match": true
+      },
+      "total_aid_fy2025": {
+        "db": 1161772.0,
+        "source": 1161772.0,
+        "match": true
+      },
+      "spending_fy2024": {
+        "db": 29401.0,
+        "source": 29401.0,
+        "match": true
+      }
+    }
+  },
+  "aid_enrollment_full_outer_gap": {
+    "aid_only_count": 20,
+    "enrollment_only_count": 108,
+    "total_count": 128
+  },
+  "validation_passed": true,
+  "failures": []
+}

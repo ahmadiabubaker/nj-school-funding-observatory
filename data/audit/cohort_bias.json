@@ -1,0 +1,322 @@
+{
+  "2018-19": {
+    "year": "2018-19",
+    "districts_with_observed_grade": 591,
+    "cohorts": {
+      "strict": {
+        "n": 471,
+        "mean_rate": 49.834,
+        "median_rate": 49.253,
+        "median_valid_scores": 532.0,
+        "mean_low_income": 29.926,
+        "median_low_income": 22.3,
+        "low_income_numeric_n": 468
+      },
+      "dropped_by_strict": {
+        "n": 120,
+        "mean_rate": 41.809,
+        "median_rate": 38.283,
+        "median_valid_scores": 223.0,
+        "mean_low_income": 40.286,
+        "median_low_income": 37.0,
+        "low_income_numeric_n": 120
+      }
+    },
+    "dropped_reason_counts_overlapping": {
+      "has_star": 115
+    },
+    "published_rate_precision_counts": {
+      "whole_number": 3102
+    },
+    "missing_rate_tokens": {
+      "*": 168,
+      "N": 19
+    },
+    "unjoined_candidate_counts_before_predictors_or_district_type": {
+      "inclusive_candidate": 530,
+      "strict_candidate": 447
+    },
+    "grade_statewide_observed": {
+      "3": {
+        "weighted_rate": 55.187,
+        "valid_scores": 96654
+      },
+      "4": {
+        "weighted_rate": 51.113,
+        "valid_scores": 99747
+      },
+      "5": {
+        "weighted_rate": 47.332,
+        "valid_scores": 99916
+      },
+      "6": {
+        "weighted_rate": 41.591,
+        "valid_scores": 99792
+      },
+      "7": {
+        "weighted_rate": 42.735,
+        "valid_scores": 94667
+      },
+      "8": {
+        "weighted_rate": 31.86,
+        "valid_scores": 57183
+      }
+    }
+  },
+  "2021-22": {
+    "year": "2021-22",
+    "districts_with_observed_grade": 583,
+    "cohorts": {
+      "strict": {
+        "n": 343,
+        "mean_rate": 44.135,
+        "median_rate": 42.994,
+        "median_valid_scores": 522.0,
+        "mean_low_income": 19.271,
+        "median_low_income": 11.3,
+        "low_income_numeric_n": 343
+      },
+      "dropped_by_strict": {
+        "n": 240,
+        "mean_rate": 32.104,
+        "median_rate": 26.645,
+        "median_valid_scores": 311.0,
+        "mean_low_income": 38.761,
+        "median_low_income": 34.75,
+        "low_income_numeric_n": 240
+      }
+    },
+    "dropped_reason_counts_overlapping": {
+      "has_star": 240
+    },
+    "published_rate_precision_counts": {
+      "whole_number": 2838
+    },
+    "missing_rate_tokens": {
+      "*": 474
+    },
+    "unjoined_candidate_counts_before_predictors_or_district_type": {
+      "inclusive_candidate": 502,
+      "strict_candidate": 321
+    },
+    "grade_statewide_observed": {
+      "3": {
+        "weighted_rate": 46.209,
+        "valid_scores": 91483
+      },
+      "4": {
+        "weighted_rate": 41.927,
+        "valid_scores": 88281
+      },
+      "5": {
+        "weighted_rate": 38.862,
+        "valid_scores": 88593
+      },
+      "6": {
+        "weighted_rate": 34.487,
+        "valid_scores": 86851
+      },
+      "7": {
+        "weighted_rate": 35.5,
+        "valid_scores": 90538
+      },
+      "8": {
+        "weighted_rate": 20.859,
+        "valid_scores": 43168
+      }
+    }
+  },
+  "2022-23": {
+    "year": "2022-23",
+    "districts_with_observed_grade": 585,
+    "cohorts": {
+      "strict": {
+        "n": 368,
+        "mean_rate": 46.352,
+        "median_rate": 44.518,
+        "median_valid_scores": 526.0,
+        "mean_low_income": 23.448,
+        "median_low_income": 15.9,
+        "low_income_numeric_n": 368
+      },
+      "dropped_by_strict": {
+        "n": 217,
+        "mean_rate": 32.202,
+        "median_rate": 28.0,
+        "median_valid_scores": 354.0,
+        "mean_low_income": 44.268,
+        "median_low_income": 46.2,
+        "low_income_numeric_n": 217
+      }
+    },
+    "dropped_reason_counts_overlapping": {
+      "has_star": 217
+    },
+    "published_rate_precision_counts": {
+      "whole_number": 2918
+    },
+    "missing_rate_tokens": {
+      "*": 391
+    },
+    "unjoined_candidate_counts_before_predictors_or_district_type": {
+      "inclusive_candidate": 512,
+      "strict_candidate": 343
+    },
+    "grade_statewide_observed": {
+      "3": {
+        "weighted_rate": 46.182,
+        "valid_scores": 93440
+      },
+      "4": {
+        "weighted_rate": 45.684,
+        "valid_scores": 91856
+      },
+      "5": {
+        "weighted_rate": 41.972,
+        "valid_scores": 91352
+      },
+      "6": {
+        "weighted_rate": 36.766,
+        "valid_scores": 90216
+      },
+      "7": {
+        "weighted_rate": 35.91,
+        "valid_scores": 86999
+      },
+      "8": {
+        "weighted_rate": 23.769,
+        "valid_scores": 45297
+      }
+    }
+  },
+  "2023-24": {
+    "year": "2023-24",
+    "districts_with_observed_grade": 589,
+    "cohorts": {
+      "strict": {
+        "n": 398,
+        "mean_rate": 46.77,
+        "median_rate": 45.402,
+        "median_valid_scores": 520.5,
+        "mean_low_income": 27.026,
+        "median_low_income": 18.15,
+        "low_income_numeric_n": 398
+      },
+      "dropped_by_strict": {
+        "n": 191,
+        "mean_rate": 34.451,
+        "median_rate": 28.333,
+        "median_valid_scores": 347.0,
+        "mean_low_income": 44.697,
+        "median_low_income": 46.0,
+        "low_income_numeric_n": 191
+      }
+    },
+    "dropped_reason_counts_overlapping": {
+      "has_star": 191
+    },
+    "published_rate_precision_counts": {
+      "whole_number": 2990
+    },
+    "missing_rate_tokens": {
+      "*": 319
+    },
+    "unjoined_candidate_counts_before_predictors_or_district_type": {
+      "inclusive_candidate": 525,
+      "strict_candidate": 374
+    },
+    "grade_statewide_observed": {
+      "3": {
+        "weighted_rate": 48.115,
+        "valid_scores": 92485
+      },
+      "4": {
+        "weighted_rate": 45.602,
+        "valid_scores": 93934
+      },
+      "5": {
+        "weighted_rate": 41.614,
+        "valid_scores": 92544
+      },
+      "6": {
+        "weighted_rate": 38.625,
+        "valid_scores": 90348
+      },
+      "7": {
+        "weighted_rate": 38.589,
+        "valid_scores": 90246
+      },
+      "8": {
+        "weighted_rate": 25.393,
+        "valid_scores": 46291
+      }
+    }
+  },
+  "2024-25": {
+    "year": "2024-25",
+    "districts_with_observed_grade": 590,
+    "cohorts": {
+      "strict": {
+        "n": 396,
+        "mean_rate": 49.162,
+        "median_rate": 47.144,
+        "median_valid_scores": 542.5,
+        "mean_low_income": 31.455,
+        "median_low_income": 24.5,
+        "low_income_numeric_n": 395
+      },
+      "dropped_by_strict": {
+        "n": 194,
+        "mean_rate": 36.242,
+        "median_rate": 30.444,
+        "median_valid_scores": 290.0,
+        "mean_low_income": 50.486,
+        "median_low_income": 55.25,
+        "low_income_numeric_n": 194
+      }
+    },
+    "dropped_reason_counts_overlapping": {
+      "has_below_10_percent": 147,
+      "has_fewer_than_10_testers": 43
+    },
+    "published_rate_precision_counts": {
+      "fractional": 2580,
+      "whole_number": 439
+    },
+    "missing_rate_tokens": {
+      "<10%": 223,
+      "Fewer than 10 testers": 70,
+      "<blank>": 6
+    },
+    "unjoined_candidate_counts_before_predictors_or_district_type": {
+      "inclusive_candidate": 522,
+      "strict_candidate": 378
+    },
+    "grade_statewide_observed": {
+      "3": {
+        "weighted_rate": 51.031,
+        "valid_scores": 89053
+      },
+      "4": {
+        "weighted_rate": 47.783,
+        "valid_scores": 91660
+      },
+      "5": {
+        "weighted_rate": 45.48,
+        "valid_scores": 92938
+      },
+      "6": {
+        "weighted_rate": 41.76,
+        "valid_scores": 90375
+      },
+      "7": {
+        "weighted_rate": 39.988,
+        "valid_scores": 89016
+      },
+      "8": {
+        "weighted_rate": 27.501,
+        "valid_scores": 44254
+      }
+    }
+  }
+}

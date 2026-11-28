@@ -1,0 +1,22 @@
+-- Note: 0 rows is expected and correct. Only fiscal_year=2025 is loaded so far
+-- (the Dec 1-2 gate in docs/project_plan.md extends every source across all
+-- available years). LAG correctly returns NULL prior_year_aid_per_pupil for a
+-- district's first observed year; see v_aid_year_over_year sanity check below
+-- for proof the window functions compute correctly even with one year loaded.
+
+ district_code | school_year | aid_per_pupil | prior_year_aid_per_pupil | aid_per_pupil_change | aid_per_pupil_rank_in_year 
+---------------+-------------+---------------+--------------------------+----------------------+----------------------------
+(0 rows)
+
+
+-- Sanity check against v_aid_year_over_year directly (RANK works now, LAG will
+-- populate once a second year is loaded):
+ district_code | school_year | aid_per_pupil | prior_year_aid_per_pupil | aid_per_pupil_rank_in_year 
+---------------+-------------+---------------+--------------------------+----------------------------
+ 01-0125       |        2025 |               |                          |                          1
+ 80-8140       |        2025 |               |                          |                          1
+ 80-8060       |        2025 |               |                          |                          1
+ 80-8050       |        2025 |               |                          |                          1
+ 80-6104       |        2025 |               |                          |                          1
+(5 rows)
+

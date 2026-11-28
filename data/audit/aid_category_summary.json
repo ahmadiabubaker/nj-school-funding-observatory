@@ -1,0 +1,219 @@
+{
+  "2015-16": {
+    "path": "data\\raw\\state_aid\\2015-16\\files\\district.xlsx",
+    "districts": 596,
+    "category_slots": 7152,
+    "numeric_cells": 7152,
+    "nonzero_cells": 3874,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 1518225.0,
+        "category_sum": 1518225.0
+      },
+      {
+        "district": "01-0110",
+        "total": 17838111.0,
+        "category_sum": 17838111.0
+      }
+    ]
+  },
+  "2016-17": {
+    "path": "data\\raw\\state_aid\\2016-17\\files\\district.xlsx",
+    "districts": 577,
+    "category_slots": 8078,
+    "numeric_cells": 8078,
+    "nonzero_cells": 4534,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 1541266.0,
+        "category_sum": 1541266.0
+      },
+      {
+        "district": "01-0110",
+        "total": 18859785.0,
+        "category_sum": 18859785.0
+      }
+    ]
+  },
+  "2017-18": {
+    "path": "data\\raw\\state_aid\\2017-18\\files\\district.xlsx",
+    "districts": 577,
+    "category_slots": 7501,
+    "numeric_cells": 7501,
+    "nonzero_cells": 4481,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 1694796.0,
+        "category_sum": 1694796.0
+      },
+      {
+        "district": "01-0110",
+        "total": 24337833.0,
+        "category_sum": 24337833.0
+      }
+    ]
+  },
+  "2018-19": {
+    "path": "data\\raw\\state_aid\\2018-19\\files\\district.xlsx",
+    "districts": 577,
+    "category_slots": 4039,
+    "numeric_cells": 4039,
+    "nonzero_cells": 2374,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 3063939.0,
+        "category_sum": 3063939.0
+      },
+      {
+        "district": "01-0110",
+        "total": 29044104.0,
+        "category_sum": 29044104.0
+      }
+    ]
+  },
+  "2019-20": {
+    "path": "data\\raw\\state_aid\\2019-20\\files\\District Details FY20 Revised.xlsx",
+    "districts": 577,
+    "category_slots": 4616,
+    "numeric_cells": 4616,
+    "nonzero_cells": 2372,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 3353912.0,
+        "category_sum": 3353912.0
+      },
+      {
+        "district": "01-0110",
+        "total": 40437510.0,
+        "category_sum": 40437510.0
+      }
+    ]
+  },
+  "2020-21": {
+    "path": "data\\raw\\state_aid\\2020-21\\files\\FY21 Revised District Detail.xlsx",
+    "districts": 577,
+    "category_slots": 4616,
+    "numeric_cells": 4616,
+    "nonzero_cells": 2355,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 3519857.0,
+        "category_sum": 3519857.0
+      },
+      {
+        "district": "01-0110",
+        "total": 46004321.0,
+        "category_sum": 46004321.0
+      }
+    ]
+  },
+  "2021-22": {
+    "path": "data\\raw\\state_aid\\2021-22\\files\\FY22 District Details, Revised Aug 2021.xlsx",
+    "districts": 577,
+    "category_slots": 5193,
+    "numeric_cells": 5193,
+    "nonzero_cells": 2350,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 4496684.0,
+        "category_sum": 4496684.0
+      },
+      {
+        "district": "01-0110",
+        "total": 72974722.0,
+        "category_sum": 72974722.0
+      }
+    ]
+  },
+  "2022-23": {
+    "path": "data\\raw\\state_aid\\2022-23\\files\\FY23 Revised District Details.xlsx",
+    "districts": 577,
+    "category_slots": 5193,
+    "numeric_cells": 5193,
+    "nonzero_cells": 2328,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 5754693.0,
+        "category_sum": 5754693.0
+      },
+      {
+        "district": "01-0110",
+        "total": 96058163.0,
+        "category_sum": 96058163.0
+      }
+    ]
+  },
+  "2023-24": {
+    "path": "data\\raw\\state_aid\\2023-24\\files\\FY24 GBM District Details.xlsx",
+    "districts": 577,
+    "category_slots": 5193,
+    "numeric_cells": 5193,
+    "nonzero_cells": 2318,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 6857377.0,
+        "category_sum": 6857377.0
+      },
+      {
+        "district": "01-0110",
+        "total": 115175426.0,
+        "category_sum": 115175426.0
+      }
+    ]
+  },
+  "2024-25": {
+    "path": "data\\raw\\state_aid\\2024-25\\files\\FY25 GBM District Details Rev.xlsx",
+    "districts": 578,
+    "category_slots": 5202,
+    "numeric_cells": 5202,
+    "nonzero_cells": 2300,
+    "mismatch_count": 0,
+    "mismatch_examples": [],
+    "examples": [
+      {
+        "district": "01-0010",
+        "total": 7311844.0,
+        "category_sum": 7311844.0
+      },
+      {
+        "district": "01-0110",
+        "total": 124586295.0,
+        "category_sum": 124586295.0
+      }
+    ]
+  },
+  "total": {
+    "districts": 5790,
+    "category_slots": 56783,
+    "numeric_cells": 56783,
+    "nonzero_cells": 29286,
+    "mismatch_count": 0
+  }
+}
