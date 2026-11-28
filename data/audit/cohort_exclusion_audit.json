@@ -1,0 +1,302 @@
+{
+  "2019": {
+    "by_exclusion_reason": {
+      "included": {
+        "n": 464,
+        "n_with_observed_outcome": 464,
+        "mean_low_income_pct": "26.922",
+        "mean_enrollment": "2567.3",
+        "mean_weighted_math_rate": "49.637",
+        "mean_observed_grade_share": "0.968"
+      },
+      "not_verified_regular_operating": {
+        "n": 84,
+        "n_with_observed_outcome": 80,
+        "mean_low_income_pct": "65.577",
+        "mean_enrollment": "700.1",
+        "mean_weighted_math_rate": "40.741",
+        "mean_observed_grade_share": "0.875"
+      },
+      "insufficient_grade_coverage": {
+        "n": 12,
+        "n_with_observed_outcome": 8,
+        "mean_low_income_pct": "28.650",
+        "mean_enrollment": "1368.3",
+        "mean_weighted_math_rate": "39.707",
+        "mean_observed_grade_share": "0.187"
+      },
+      "insufficient_valid_scores": {
+        "n": 36,
+        "n_with_observed_outcome": 36,
+        "mean_low_income_pct": "22.289",
+        "mean_enrollment": "136.7",
+        "mean_weighted_math_rate": "52.476",
+        "mean_observed_grade_share": "0.884"
+      }
+    },
+    "inclusive_cohort": {
+      "n": 464,
+      "n_with_observed_outcome": 464,
+      "mean_low_income_pct": "26.922",
+      "mean_enrollment": "2567.3",
+      "mean_weighted_math_rate": "49.637",
+      "mean_observed_grade_share": "0.968"
+    },
+    "complete_grade_subset_of_inclusive": {
+      "n": 390,
+      "n_with_observed_outcome": 390,
+      "mean_low_income_pct": "23.937",
+      "mean_enrollment": "2373.9",
+      "mean_weighted_math_rate": "51.638",
+      "mean_observed_grade_share": "1.000"
+    },
+    "excluded_from_inclusive_total": {
+      "n": 132,
+      "n_with_observed_outcome": 124,
+      "mean_low_income_pct": "50.181",
+      "mean_enrollment": "607.2",
+      "mean_weighted_math_rate": "44.081",
+      "mean_observed_grade_share": "0.815"
+    }
+  },
+  "2022": {
+    "by_exclusion_reason": {
+      "included": {
+        "n": 440,
+        "n_with_observed_outcome": 440,
+        "mean_low_income_pct": "20.818",
+        "mean_enrollment": "2528.7",
+        "mean_weighted_math_rate": "41.387",
+        "mean_observed_grade_share": "0.924"
+      },
+      "not_verified_regular_operating": {
+        "n": 86,
+        "n_with_observed_outcome": 81,
+        "mean_low_income_pct": "61.516",
+        "mean_enrollment": "784.8",
+        "mean_weighted_math_rate": "30.476",
+        "mean_observed_grade_share": "0.673"
+      },
+      "insufficient_grade_coverage": {
+        "n": 28,
+        "n_with_observed_outcome": 18,
+        "mean_low_income_pct": "44.096",
+        "mean_enrollment": "2892.2",
+        "mean_weighted_math_rate": "19.090",
+        "mean_observed_grade_share": "0.190"
+      },
+      "insufficient_valid_scores": {
+        "n": 42,
+        "n_with_observed_outcome": 42,
+        "mean_low_income_pct": "19.033",
+        "mean_enrollment": "156.9",
+        "mean_weighted_math_rate": "45.086",
+        "mean_observed_grade_share": "0.806"
+      }
+    },
+    "inclusive_cohort": {
+      "n": 440,
+      "n_with_observed_outcome": 440,
+      "mean_low_income_pct": "20.818",
+      "mean_enrollment": "2528.7",
+      "mean_weighted_math_rate": "41.387",
+      "mean_observed_grade_share": "0.924"
+    },
+    "complete_grade_subset_of_inclusive": {
+      "n": 284,
+      "n_with_observed_outcome": 284,
+      "mean_low_income_pct": "15.412",
+      "mean_enrollment": "2280.8",
+      "mean_weighted_math_rate": "45.026",
+      "mean_observed_grade_share": "1.000"
+    },
+    "excluded_from_inclusive_total": {
+      "n": 156,
+      "n_with_observed_outcome": 141,
+      "mean_low_income_pct": "46.952",
+      "mean_enrollment": "994.0",
+      "mean_weighted_math_rate": "33.375",
+      "mean_observed_grade_share": "0.622"
+    }
+  },
+  "2023": {
+    "by_exclusion_reason": {
+      "included": {
+        "n": 446,
+        "n_with_observed_outcome": 446,
+        "mean_low_income_pct": "26.117",
+        "mean_enrollment": "2579.8",
+        "mean_weighted_math_rate": "43.277",
+        "mean_observed_grade_share": "0.933"
+      },
+      "not_verified_regular_operating": {
+        "n": 85,
+        "n_with_observed_outcome": 80,
+        "mean_low_income_pct": "61.368",
+        "mean_enrollment": "797.6",
+        "mean_weighted_math_rate": "32.372",
+        "mean_observed_grade_share": "0.735"
+      },
+      "insufficient_grade_coverage": {
+        "n": 24,
+        "n_with_observed_outcome": 19,
+        "mean_low_income_pct": "49.625",
+        "mean_enrollment": "2312.3",
+        "mean_weighted_math_rate": "23.747",
+        "mean_observed_grade_share": "0.212"
+      },
+      "insufficient_valid_scores": {
+        "n": 40,
+        "n_with_observed_outcome": 40,
+        "mean_low_income_pct": "18.140",
+        "mean_enrollment": "145.0",
+        "mean_weighted_math_rate": "45.075",
+        "mean_observed_grade_share": "0.867"
+      }
+    },
+    "inclusive_cohort": {
+      "n": 446,
+      "n_with_observed_outcome": 446,
+      "mean_low_income_pct": "26.117",
+      "mean_enrollment": "2579.8",
+      "mean_weighted_math_rate": "43.277",
+      "mean_observed_grade_share": "0.933"
+    },
+    "complete_grade_subset_of_inclusive": {
+      "n": 304,
+      "n_with_observed_outcome": 304,
+      "mean_low_income_pct": "19.578",
+      "mean_enrollment": "2307.1",
+      "mean_weighted_math_rate": "47.467",
+      "mean_observed_grade_share": "1.000"
+    },
+    "excluded_from_inclusive_total": {
+      "n": 149,
+      "n_with_observed_outcome": 139,
+      "mean_low_income_pct": "47.872",
+      "mean_enrollment": "866.4",
+      "mean_weighted_math_rate": "34.848",
+      "mean_observed_grade_share": "0.686"
+    }
+  },
+  "2024": {
+    "by_exclusion_reason": {
+      "included": {
+        "n": 451,
+        "n_with_observed_outcome": 451,
+        "mean_low_income_pct": "27.701",
+        "mean_enrollment": "2589.5",
+        "mean_weighted_math_rate": "44.586",
+        "mean_observed_grade_share": "0.936"
+      },
+      "not_verified_regular_operating": {
+        "n": 86,
+        "n_with_observed_outcome": 82,
+        "mean_low_income_pct": "61.797",
+        "mean_enrollment": "839.3",
+        "mean_weighted_math_rate": "34.959",
+        "mean_observed_grade_share": "0.813"
+      },
+      "insufficient_grade_coverage": {
+        "n": 17,
+        "n_with_observed_outcome": 12,
+        "mean_low_income_pct": "47.612",
+        "mean_enrollment": "2477.4",
+        "mean_weighted_math_rate": "30.528",
+        "mean_observed_grade_share": "0.201"
+      },
+      "insufficient_valid_scores": {
+        "n": 42,
+        "n_with_observed_outcome": 42,
+        "mean_low_income_pct": "23.576",
+        "mean_enrollment": "147.2",
+        "mean_weighted_math_rate": "46.257",
+        "mean_observed_grade_share": "0.831"
+      }
+    },
+    "inclusive_cohort": {
+      "n": 451,
+      "n_with_observed_outcome": 451,
+      "mean_low_income_pct": "27.701",
+      "mean_enrollment": "2589.5",
+      "mean_weighted_math_rate": "44.586",
+      "mean_observed_grade_share": "0.936"
+    },
+    "complete_grade_subset_of_inclusive": {
+      "n": 316,
+      "n_with_observed_outcome": 316,
+      "mean_low_income_pct": "20.720",
+      "mean_enrollment": "2357.4",
+      "mean_weighted_math_rate": "49.070",
+      "mean_observed_grade_share": "1.000"
+    },
+    "excluded_from_inclusive_total": {
+      "n": 145,
+      "n_with_observed_outcome": 136,
+      "mean_low_income_pct": "49.063",
+      "mean_enrollment": "830.8",
+      "mean_weighted_math_rate": "38.057",
+      "mean_observed_grade_share": "0.747"
+    }
+  },
+  "2025": {
+    "by_exclusion_reason": {
+      "included": {
+        "n": 452,
+        "n_with_observed_outcome": 452,
+        "mean_low_income_pct": "32.661",
+        "mean_enrollment": "2581.0",
+        "mean_weighted_math_rate": "46.665",
+        "mean_observed_grade_share": "0.945"
+      },
+      "not_verified_regular_operating": {
+        "n": 86,
+        "n_with_observed_outcome": 84,
+        "mean_low_income_pct": "69.051",
+        "mean_enrollment": "834.6",
+        "mean_weighted_math_rate": "36.087",
+        "mean_observed_grade_share": "0.846"
+      },
+      "insufficient_grade_coverage": {
+        "n": 14,
+        "n_with_observed_outcome": 13,
+        "mean_low_income_pct": "48.207",
+        "mean_enrollment": "3027.7",
+        "mean_weighted_math_rate": "30.626",
+        "mean_observed_grade_share": "0.274"
+      },
+      "insufficient_valid_scores": {
+        "n": 41,
+        "n_with_observed_outcome": 41,
+        "mean_low_income_pct": "26.598",
+        "mean_enrollment": "155.8",
+        "mean_weighted_math_rate": "48.220",
+        "mean_observed_grade_share": "0.799"
+      }
+    },
+    "inclusive_cohort": {
+      "n": 452,
+      "n_with_observed_outcome": 452,
+      "mean_low_income_pct": "32.661",
+      "mean_enrollment": "2581.0",
+      "mean_weighted_math_rate": "46.665",
+      "mean_observed_grade_share": "0.945"
+    },
+    "complete_grade_subset_of_inclusive": {
+      "n": 340,
+      "n_with_observed_outcome": 340,
+      "mean_low_income_pct": "26.829",
+      "mean_enrollment": "2165.6",
+      "mean_weighted_math_rate": "50.434",
+      "mean_observed_grade_share": "1.000"
+    },
+    "excluded_from_inclusive_total": {
+      "n": 141,
+      "n_with_observed_outcome": 138,
+      "mean_low_income_pct": "54.637",
+      "mean_enrollment": "855.0",
+      "mean_weighted_math_rate": "39.177",
+      "mean_observed_grade_share": "0.775"
+    }
+  }
+}

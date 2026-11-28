@@ -1,0 +1,254 @@
+{
+  "development_years": [
+    2019,
+    2022,
+    2023
+  ],
+  "grid": [
+    {
+      "observed_grade_share_min": 0.0,
+      "min_valid_scores": 0,
+      "n": 1513,
+      "mean_low_income_pct": "24.890",
+      "mean_weighted_math_rate": "44.442"
+    },
+    {
+      "observed_grade_share_min": 0.0,
+      "min_valid_scores": 50,
+      "n": 1473,
+      "mean_low_income_pct": "25.131",
+      "mean_weighted_math_rate": "44.391"
+    },
+    {
+      "observed_grade_share_min": 0.0,
+      "min_valid_scores": 100,
+      "n": 1372,
+      "mean_low_income_pct": "25.212",
+      "mean_weighted_math_rate": "44.385"
+    },
+    {
+      "observed_grade_share_min": 0.0,
+      "min_valid_scores": 150,
+      "n": 1277,
+      "mean_low_income_pct": "25.126",
+      "mean_weighted_math_rate": "44.631"
+    },
+    {
+      "observed_grade_share_min": 0.0,
+      "min_valid_scores": 200,
+      "n": 1190,
+      "mean_low_income_pct": "24.869",
+      "mean_weighted_math_rate": "44.784"
+    },
+    {
+      "observed_grade_share_min": 0.25,
+      "min_valid_scores": 0,
+      "n": 1500,
+      "mean_low_income_pct": "24.621",
+      "mean_weighted_math_rate": "44.638"
+    },
+    {
+      "observed_grade_share_min": 0.25,
+      "min_valid_scores": 50,
+      "n": 1463,
+      "mean_low_income_pct": "24.866",
+      "mean_weighted_math_rate": "44.596"
+    },
+    {
+      "observed_grade_share_min": 0.25,
+      "min_valid_scores": 100,
+      "n": 1365,
+      "mean_low_income_pct": "25.020",
+      "mean_weighted_math_rate": "44.542"
+    },
+    {
+      "observed_grade_share_min": 0.25,
+      "min_valid_scores": 150,
+      "n": 1270,
+      "mean_low_income_pct": "24.920",
+      "mean_weighted_math_rate": "44.802"
+    },
+    {
+      "observed_grade_share_min": 0.25,
+      "min_valid_scores": 200,
+      "n": 1183,
+      "mean_low_income_pct": "24.646",
+      "mean_weighted_math_rate": "44.967"
+    },
+    {
+      "observed_grade_share_min": 0.4,
+      "min_valid_scores": 0,
+      "n": 1468,
+      "mean_low_income_pct": "24.266",
+      "mean_weighted_math_rate": "45.047"
+    },
+    {
+      "observed_grade_share_min": 0.4,
+      "min_valid_scores": 50,
+      "n": 1444,
+      "mean_low_income_pct": "24.469",
+      "mean_weighted_math_rate": "44.957"
+    },
+    {
+      "observed_grade_share_min": 0.4,
+      "min_valid_scores": 100,
+      "n": 1350,
+      "mean_low_income_pct": "24.663",
+      "mean_weighted_math_rate": "44.847"
+    },
+    {
+      "observed_grade_share_min": 0.4,
+      "min_valid_scores": 150,
+      "n": 1258,
+      "mean_low_income_pct": "24.584",
+      "mean_weighted_math_rate": "45.062"
+    },
+    {
+      "observed_grade_share_min": 0.4,
+      "min_valid_scores": 200,
+      "n": 1172,
+      "mean_low_income_pct": "24.306",
+      "mean_weighted_math_rate": "45.223"
+    },
+    {
+      "observed_grade_share_min": 0.5,
+      "min_valid_scores": 0,
+      "n": 1468,
+      "mean_low_income_pct": "24.266",
+      "mean_weighted_math_rate": "45.047"
+    },
+    {
+      "observed_grade_share_min": 0.5,
+      "min_valid_scores": 50,
+      "n": 1444,
+      "mean_low_income_pct": "24.469",
+      "mean_weighted_math_rate": "44.957"
+    },
+    {
+      "observed_grade_share_min": 0.5,
+      "min_valid_scores": 100,
+      "n": 1350,
+      "mean_low_income_pct": "24.663",
+      "mean_weighted_math_rate": "44.847"
+    },
+    {
+      "observed_grade_share_min": 0.5,
+      "min_valid_scores": 150,
+      "n": 1258,
+      "mean_low_income_pct": "24.584",
+      "mean_weighted_math_rate": "45.062"
+    },
+    {
+      "observed_grade_share_min": 0.5,
+      "min_valid_scores": 200,
+      "n": 1172,
+      "mean_low_income_pct": "24.306",
+      "mean_weighted_math_rate": "45.223"
+    },
+    {
+      "observed_grade_share_min": 0.6,
+      "min_valid_scores": 0,
+      "n": 1432,
+      "mean_low_income_pct": "23.779",
+      "mean_weighted_math_rate": "45.478"
+    },
+    {
+      "observed_grade_share_min": 0.6,
+      "min_valid_scores": 50,
+      "n": 1416,
+      "mean_low_income_pct": "23.903",
+      "mean_weighted_math_rate": "45.422"
+    },
+    {
+      "observed_grade_share_min": 0.6,
+      "min_valid_scores": 100,
+      "n": 1325,
+      "mean_low_income_pct": "24.135",
+      "mean_weighted_math_rate": "45.279"
+    },
+    {
+      "observed_grade_share_min": 0.6,
+      "min_valid_scores": 150,
+      "n": 1236,
+      "mean_low_income_pct": "24.035",
+      "mean_weighted_math_rate": "45.485"
+    },
+    {
+      "observed_grade_share_min": 0.6,
+      "min_valid_scores": 200,
+      "n": 1153,
+      "mean_low_income_pct": "23.868",
+      "mean_weighted_math_rate": "45.607"
+    },
+    {
+      "observed_grade_share_min": 0.75,
+      "min_valid_scores": 0,
+      "n": 1367,
+      "mean_low_income_pct": "22.762",
+      "mean_weighted_math_rate": "46.402"
+    },
+    {
+      "observed_grade_share_min": 0.75,
+      "min_valid_scores": 50,
+      "n": 1353,
+      "mean_low_income_pct": "22.864",
+      "mean_weighted_math_rate": "46.338"
+    },
+    {
+      "observed_grade_share_min": 0.75,
+      "min_valid_scores": 100,
+      "n": 1276,
+      "mean_low_income_pct": "23.027",
+      "mean_weighted_math_rate": "46.203"
+    },
+    {
+      "observed_grade_share_min": 0.75,
+      "min_valid_scores": 150,
+      "n": 1196,
+      "mean_low_income_pct": "22.998",
+      "mean_weighted_math_rate": "46.330"
+    },
+    {
+      "observed_grade_share_min": 0.75,
+      "min_valid_scores": 200,
+      "n": 1117,
+      "mean_low_income_pct": "22.832",
+      "mean_weighted_math_rate": "46.423"
+    },
+    {
+      "observed_grade_share_min": 1.0,
+      "min_valid_scores": 0,
+      "n": 1034,
+      "mean_low_income_pct": "20.093",
+      "mean_weighted_math_rate": "48.474"
+    },
+    {
+      "observed_grade_share_min": 1.0,
+      "min_valid_scores": 50,
+      "n": 1028,
+      "mean_low_income_pct": "20.169",
+      "mean_weighted_math_rate": "48.406"
+    },
+    {
+      "observed_grade_share_min": 1.0,
+      "min_valid_scores": 100,
+      "n": 978,
+      "mean_low_income_pct": "20.099",
+      "mean_weighted_math_rate": "48.421"
+    },
+    {
+      "observed_grade_share_min": 1.0,
+      "min_valid_scores": 150,
+      "n": 931,
+      "mean_low_income_pct": "19.990",
+      "mean_weighted_math_rate": "48.408"
+    },
+    {
+      "observed_grade_share_min": 1.0,
+      "min_valid_scores": 200,
+      "n": 869,
+      "mean_low_income_pct": "19.766",
+      "mean_weighted_math_rate": "48.625"
+    }
+  ]
+}

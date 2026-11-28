@@ -1,0 +1,239 @@
+{
+  "source_editions": [
+    {
+      "edition_year": 2018,
+      "path": "data\\raw\\tges\\2018\\files\\CSG1.CSV",
+      "url": "https://nj.gov/education/guide/docs/2018_TGES.zip",
+      "label": "TGES 2018 CSG1"
+    },
+    {
+      "edition_year": 2020,
+      "path": "data\\raw\\tges\\2020\\files\\CSG1.CSV",
+      "url": "https://nj.gov/education/guide/docs/2020_TGES.zip",
+      "label": "TGES 2020 CSG1"
+    },
+    {
+      "edition_year": 2022,
+      "path": "data\\raw\\tges\\2022\\files\\CSG1.CSV",
+      "url": "https://nj.gov/education/guide/docs/2022_TGES.zip",
+      "label": "TGES 2022 CSG1"
+    },
+    {
+      "edition_year": 2024,
+      "path": "data\\raw\\district_type\\2024\\TGES_Zip\\CSG1.CSV",
+      "url": "https://nj.gov/education/guide/docs/2024/TGES24_Zipped.zip",
+      "label": "TGES 2024 CSG1"
+    },
+    {
+      "edition_year": 2025,
+      "path": "data\\raw\\district_type\\2025\\TGES2025_Zipped\\CSG1.CSV",
+      "url": "https://www.nj.gov/education/guide/docs/2025/TGES2025_Zipped.zip",
+      "label": "TGES 2025 CSG1"
+    }
+  ],
+  "total_charter_host_county_redirects_applied": 434,
+  "matched_count": 670,
+  "unmatched_db_count": 39,
+  "unmatched_tges_only_count": 0,
+  "type_changed_across_editions_count": 0,
+  "type_changed_across_editions": [],
+  "unmatched_db_districts": [
+    {
+      "district_code": "01-0960",
+      "name": "Corbin City",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "01-2780",
+      "name": "Longport",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "03-4500",
+      "name": "Rockleigh",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "03-4845",
+      "name": "South  Bergen Jointure Commission School District",
+      "current_type_unverified": "other"
+    },
+    {
+      "district_code": "05-5490",
+      "name": "WASHINGTON TWP",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "07-0695",
+      "name": "CAMDEN CO ED SERV COMM",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "07-0810",
+      "name": "Chesilhurst",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "07-2130",
+      "name": "Hi Nella",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "09-0730",
+      "name": "Cape May Point",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "09-4700",
+      "name": "Sea Isle City",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "09-5700",
+      "name": "West Wildwood",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "13-1387",
+      "name": "Essex Regional Educational Services Commission",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "15-3580",
+      "name": "Newfield Boro",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "19-2305",
+      "name": "Hunterdon County Educational Services Commission",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "21-1431",
+      "name": "Marie H. Katzenbach School For The Deaf",
+      "current_type_unverified": "state"
+    },
+    {
+      "district_code": "23-3145",
+      "name": "Educational Services Commission Of New Jersey",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "25-0050",
+      "name": "Allenhurst",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "25-0225",
+      "name": "Bayshore Jointure Commission School District",
+      "current_type_unverified": "other"
+    },
+    {
+      "district_code": "25-2320",
+      "name": "Interlaken",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "25-3255",
+      "name": "Monmouth-Ocean Educational Services Commission School Distri",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "25-4840",
+      "name": "Lake Como",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "25-5645",
+      "name": "Loch Arbour",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "27-3364",
+      "name": "Educational Services Commission Of Morris County",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "29-4720",
+      "name": "Seaside Park Boro",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "31-3975",
+      "name": "Northern Region Educational Services Commission",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "33-1340",
+      "name": "ELMER BORO",
+      "current_type_unverified": "regular_operating"
+    },
+    {
+      "district_code": "35-4805",
+      "name": "Somerset County Educational Services Commission School Distr",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "37-5105",
+      "name": "Sussex County Educational Services Commission",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "39-3395",
+      "name": "Morris-Union Jointure Commission School District",
+      "current_type_unverified": "other"
+    },
+    {
+      "district_code": "39-5245",
+      "name": "Union County Educational Services Commission",
+      "current_type_unverified": "educational_services"
+    },
+    {
+      "district_code": "80-6024",
+      "name": "Camdens Pride Charter School",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6037",
+      "name": "Newark Legacy CS",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6059",
+      "name": "Newark Prep Charter School",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6063",
+      "name": "Camden Community Charter School",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6083",
+      "name": "Knowledge A to Z Charter School",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6090",
+      "name": "Paulo Freire Charter School",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6091",
+      "name": "Merit Prep CS of Newark",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6212",
+      "name": "Camden Academy Charter HS",
+      "current_type_unverified": "charter"
+    },
+    {
+      "district_code": "80-6215",
+      "name": "Camden's Promise CS",
+      "current_type_unverified": "charter"
+    }
+  ],
+  "unmatched_tges_only_codes": [],
+  "note_on_unmatched": "unmatched_db_districts keep their pre-existing (unverified) district_type and type_verified=FALSE -- never forced to a label on the strength of this source. Checked separately: 9 of these are charters (80-xxxx) with enrollment only in 2016 or 2016-2017 (closed before every held TGES edition, 2018 being earliest); the rest are special-services/educational-services/jointure commissions and a handful of small shore/sending municipalities with no independent per-pupil operating cost, consistent with their earlier-documented absence from the aid table (see docs/decisions.md)."
+}

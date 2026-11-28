@@ -175,11 +175,93 @@ canonical-aid-version ambiguity check, and a NULL-ranking sanity check on
 `v_aid_year_over_year`. Both exit 1 and print every failure if any contract
 is violated.
 
-## API and frontend
+## Analysis phase: district types, cohort, EDA
 
-Not yet implemented (`api/`, `web/` are empty placeholders). See
-`docs/project_plan.md`, "Work schedule and acceptance gates," for the planned
-Dec 1-4 build order.
+Reads from an already-loaded database (run `scripts/run_full_load.py` first;
+this phase never touches ingestion). One command regenerates everything:
+
+```bash
+./.venv/Scripts/python.exe analysis/run_analysis.py
+```
+
+In order: applies migrations (including `003_district_type_history.sql`,
+`004_cohort_eligibility_view.sql`, and the later grade-pattern migration
+`005_reported_test_grades.sql`),
+fills in any unverified `district_type` with the draft heuristic (safe to
+rerun -- it skips any row already `type_verified = TRUE`), runs official
+district-type verification, the cohort threshold assessment and exclusion
+audit, the feature-availability/retrospective-lag check, and the four
+exploratory figures.
+
+**District-type verification** (`analysis/district_types.py`): source is
+NJDOE's own Taxpayers' Guide to Education Spending "CSG1.CSV" district-group
+file, held in five editions (2018, 2020, 2022, 2024, 2025 -- see
+`data/manifest.csv` for URL/publication-date/hash of each). Keyed by county
+name + district number, not district name; combined with the already-proven
+`county_map()` this gives an exact code, no fuzzy matching anywhere. Every
+edition files charters under their geographic host county (the same bug
+class found in the TGES spending files during the historical-load phase);
+the same `resolve_district_code()` redirect fixes it here too. Result:
+**670/709 districts matched and written as `type_verified = TRUE`** (99
+charter, 21 county_vocational, 542 regular_operating, 8 special_services);
+**39 left explicitly unverified** (9 charters that closed in 2016/2017,
+before every held edition; 10 educational-services commissions; 3 jointure
+commissions; 1 state-run school; 16 small shore/sending municipalities with
+no independent per-pupil operating cost). Zero type changes detected for any
+code across the 5 editions it appears in. Full report:
+`data/audit/district_type_verification.json`.
+
+**Cohort definition** (`analysis/cohort.py`): candidate rule (>=50% of
+reported grade-3-8 rows observed, >=100 observed valid scores, officially
+verified regular-operating only) assessed on development years 2019/2022/
+2023 only -- the full sensitivity grid is in
+`data/audit/cohort_threshold_sensitivity.json`. The grid shows grade-coverage
+share is the dominant driver of selection bias (mean low-income falls from
+~25% to ~20% as the share floor rises from 0 to 1.0; the min-valid-scores
+floor moves it much less), which is why the 50%/100 rule is not simply "the
+strictest cleanest rule" -- see `docs/decisions.md` for the frozen
+reasoning. The frozen analysis table has one row per district-year with an
+eligibility flag: 2,976 rows total, 2,253 eligible, and zero duplicate
+`(district_code, school_year)` pairs. It is
+`data/audit/analysis_dataset.csv`. The per-year exclusion audit
+(`data/audit/cohort_exclusion_audit.json`) shows the inclusive cohort has a
+higher mean low-income share and a lower mean outcome than the
+all-grades-observed subset in **every one of the 5 loaded years**, not only
+2025.
+
+**Feature availability** (`analysis/features.py`): states source table/year/
+publication timing for every proposed predictor and actually verifies
+(against live rows, not the view's comment) that `spending_per_pupil_prior_year`
+in `v_district_year` has `fiscal_year = school_year - 1`. It also checks the
+exported `aid_per_pupil_prior_year` against the preceding fiscal year. These
+are accounting-year checks, not proof of publication before an assessment:
+FY2024 audited spending was released after spring 2025 testing. Report:
+`data/audit/feature_availability.json`.
+
+**Figures** (`analysis/eda.py`, all in `output/figures/`): source/target
+coverage by year; aid-per-pupil trend (NOMINAL dollars only -- no validated
+CPI series was available to this phase, stated rather than faked); 2023
+math outcome vs. low-income share colored by cohort inclusion; math outcome
+distribution by verified district type.
+
+**Frozen for the next (modeling) phase**, recorded in `docs/decisions.md`:
+population = verified regular-operating districts meeting the frozen
+50%/100 rule; target = valid-score-weighted mean of observed grade 3-8 All
+Students math cells; features = low-income/English-learner/disability %
+(same-year, retrospective), enrollment (same-year fall count), aid and
+spending per pupil (prior fiscal year), and the reported grade 3-8 test
+pattern (retrospective grade-mix adjustment). The ML phase must report a
+six-reported-grades sensitivity alongside the primary cohort. Split = train
+2019/2022/2023, confirm
+2024, final-score 2025 once. 2025 has already been examined for aggregate
+schema/coverage in prior audits -- disclosed, not hidden -- but nothing in
+this phase used 2025 to pick a threshold or a feature.
+
+## API, frontend, and modeling
+
+Not yet implemented (`api/`, `web/` are empty placeholders; no model has
+been trained). See `docs/project_plan.md`, "Work schedule and acceptance
+gates," for the planned build order.
 
 ## What this project never does
 

@@ -1,0 +1,117 @@
+{
+  "feature_table": [
+    {
+      "feature": "low_income_pct",
+      "source_table": "district_demographic",
+      "source_year_relative_to_outcome": "same school_year as outcome",
+      "publication_timing": "Published in the same SPR workbook/release as the math outcome for that year.",
+      "retrospective": true
+    },
+    {
+      "feature": "english_learner_pct",
+      "source_table": "district_demographic",
+      "source_year_relative_to_outcome": "same school_year as outcome",
+      "publication_timing": "Published in the same SPR workbook/release as the math outcome for that year.",
+      "retrospective": true
+    },
+    {
+      "feature": "disability_pct",
+      "source_table": "district_demographic",
+      "source_year_relative_to_outcome": "same school_year as outcome",
+      "publication_timing": "Published in the same SPR workbook/release as the math outcome for that year.",
+      "retrospective": true
+    },
+    {
+      "feature": "total_enrollment",
+      "source_table": "enrollment",
+      "source_year_relative_to_outcome": "same school_year as outcome",
+      "publication_timing": "NJDOE Fall enrollment count for the same school year as the outcome; published in fall, before the spring assessment, so it genuinely precedes the outcome within the school year even though both share the same school_year label.",
+      "retrospective": false
+    },
+    {
+      "feature": "aid_per_pupil_prior_year",
+      "source_table": "state_aid via v_aid_per_pupil",
+      "source_year_relative_to_outcome": "fiscal_year = outcome school_year MINUS 1; denominator is that prior year's fall enrollment",
+      "publication_timing": "The accounting year precedes the outcome year. Publication dates of the specific aid revisions loaded have not been verified for prospective use.",
+      "retrospective": true
+    },
+    {
+      "feature": "spending_per_pupil_prior_year",
+      "source_table": "spending via v_district_year",
+      "source_year_relative_to_outcome": "fiscal_year = outcome school_year MINUS 1",
+      "publication_timing": "The accounting year precedes the outcome year, but publication can follow the assessment. NJDOE released the 2025 TGES, which reports FY2024 actual spending, on December 9, 2025, after the spring 2025 assessment.",
+      "source_url": "https://www.nj.gov/education/news/2025/MurphyAdministrationAnnounces2025TaxpayersGuideToEducationSpending.pdf",
+      "retrospective": true
+    },
+    {
+      "feature": "reported_test_grade_pattern",
+      "source_table": "assessment_math_grade via v_cohort_eligibility",
+      "source_year_relative_to_outcome": "same school_year as outcome",
+      "publication_timing": "Derived from which grade 3-8 test rows the district reported, including suppressed rows; available with the outcome release. Use as a grade-composition adjustment, not as a prospective predictor.",
+      "retrospective": true
+    }
+  ],
+  "prior_year_lag_verification": {
+    "checked_groups": 9,
+    "violations": [],
+    "lag_confirmed_for_every_group": true,
+    "detail": [
+      {
+        "school_year": 2017,
+        "spending_fiscal_year_prior_year": 2016,
+        "row_count": 657
+      },
+      {
+        "school_year": 2018,
+        "spending_fiscal_year_prior_year": 2017,
+        "row_count": 656
+      },
+      {
+        "school_year": 2019,
+        "spending_fiscal_year_prior_year": 2018,
+        "row_count": 658
+      },
+      {
+        "school_year": 2020,
+        "spending_fiscal_year_prior_year": 2019,
+        "row_count": 659
+      },
+      {
+        "school_year": 2021,
+        "spending_fiscal_year_prior_year": 2020,
+        "row_count": 657
+      },
+      {
+        "school_year": 2022,
+        "spending_fiscal_year_prior_year": 2021,
+        "row_count": 658
+      },
+      {
+        "school_year": 2023,
+        "spending_fiscal_year_prior_year": 2022,
+        "row_count": 656
+      },
+      {
+        "school_year": 2024,
+        "spending_fiscal_year_prior_year": 2023,
+        "row_count": 653
+      },
+      {
+        "school_year": 2025,
+        "spending_fiscal_year_prior_year": 2024,
+        "row_count": 653
+      }
+    ]
+  },
+  "prior_year_aid_lag_verification": {
+    "populated_rows_checked": 2969,
+    "violations": [],
+    "lag_confirmed": true
+  },
+  "retrospective_disclosure": "This analysis is RETROSPECTIVE, not predictive-in-advance. Same-year SPR demographics and the reported test-grade pattern arrive with the outcome. Prior-year accounting labels do not prove prior publication: FY2024 audited spending was published in the December 9, 2025 TGES, after spring 2025 testing. Publication timing of loaded aid revisions has not been verified for every year.",
+  "limitations": {
+    "grade_span_differences": "Not every district serves grades 3-8 -- K-6, K-8, and 7-12/9-12 districts exist (see the official TGES operating-type groups in data/audit/district_type_verification.json). grades_reported in v_cohort_eligibility may be lower than 6 for these by design. The exact reported_test_grade_pattern is exported for model adjustment, and the all-six-reported-grades subset should be evaluated separately. Comparing weighted rates across different grade patterns compares different tested populations.",
+    "algebra_i_displacement": "Some 8th graders take Algebra I (a separate MathPerformancebyTest row, not counted as a Grade 8 cell) instead of Grade 8 math, which the project's source audit (docs/data_evaluation.md) already flagged as a plausible contributor to the statewide grade-8 valid-score gap seen in cohort_bias.json (44,254 valid scores at grade 8 vs ~89,000-93,000 at other grades in 2025). This is not quantified here as a causal share of the gap.",
+    "no_causal_claims": "Nothing in this phase's output should be read as a causal effect of funding on outcomes. All relationships reported are descriptive/associational."
+  }
+}

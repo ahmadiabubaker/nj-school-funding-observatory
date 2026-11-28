@@ -70,16 +70,58 @@ review pass is itself a signal: verify new years/sources against their own
 sources independently before trusting a loader "probably works the same as last
 time."
 
+## Analysis phase: district types verified, cohort frozen, EDA done
+
+One command regenerates all of it, against an already-loaded database:
+`.venv/Scripts/python.exe analysis/run_analysis.py` (run `scripts/run_full_load.py`
+first if starting from empty; this phase never touches ingestion). New code
+lives under `analysis/` (`district_types.py`, `cohort.py`, `features.py`,
+`eda.py`, `run_analysis.py`) — `scripts/` stays ingestion/validation only.
+
+- **District types verified** against NJDOE's own TGES "CSG1.CSV" district-group
+  file (5 editions: 2018/2020/2022/2024/2025, code-keyed by county+district
+  number, never by name; provenance in `data/manifest.csv`). **670/709 districts
+  now `type_verified = TRUE`**; 39 explicitly left unverified (9 charters that
+  closed in 2016/2017 before every held edition, 10 ed-services commissions, 3
+  jointure commissions, 1 state-run school, 16 small shore/sending towns).
+  `scripts/loaders/classify_district_types_draft.py` is now safe to rerun any
+  time — it skips rows already `type_verified = TRUE`, so it can never clobber
+  the verified result. New additive table `district_type_history` (migration
+  `003`) holds the per-edition evidence trail; zero genuine type changes found
+  across any code present in multiple editions.
+- **Cohort rule frozen**: verified regular-operating, ≥50% of reported grade
+  3-8 rows observed, ≥100 observed valid scores — chosen from a full
+  sensitivity grid run on 2019/2022/2023 only (never 2024/2025), recorded in
+  `docs/decisions.md`. New view `v_cohort_eligibility` (migration `004`);
+  migration `005` adds the exact reported test-grade pattern. Frozen analysis
+  table: `data/audit/analysis_dataset.csv`, 2,976 district-year rows with an
+  eligibility flag (2,253 eligible), zero duplicates, every eligible row
+  independently confirmed `type_verified=TRUE`.
+- **Exclusion audit** (`data/audit/cohort_exclusion_audit.json`) shows the
+  inclusive cohort has higher mean low-income and lower mean outcome than its
+  own complete-grade subset in **every one of the 5 loaded years**, not just
+  2025 — extends what `scripts/audit_cohort_bias.py` found for 2025 alone.
+- **Feature availability + retrospective framing**
+  (`data/audit/feature_availability.json`): verified directly against live rows
+  (not assumed from a comment) that prior-year spending and the exported
+  prior-year aid per pupil have the intended accounting-year lag. Audited
+  spending can be published after the outcome assessment, so the analysis
+  remains retrospective. The exported test-grade pattern supports adjustment
+  for grade mix and a six-grade sensitivity. Grade-span differences and
+  Algebra I displacement remain limitations; no causal funding claim is made.
+- **4 figures** in `output/figures/`, nominal dollars only (no CPI series was
+  validated this phase — stated plainly rather than faked).
+- Full clean-rebuild acceptance test run twice (mid-development and from a
+  final `docker compose down -v` reset), byte-identical both times.
+
 ## What does not exist yet
 
-No `api/` or `web/` implementation (empty placeholder directories). No figures,
-no notebooks, no model artifacts. District-type classification is a draft
-heuristic only (`type_verified = FALSE` on every row) — real verification against
-NJDOE's own district-type list is the next milestone. The 2015-16 through 2018-19
-enrollment years are not independently re-verified by `validate_full_load.py`
-(flagged explicitly in its JSON output, not silently assumed correct) — they reuse
-the already-proven generic parser from `scripts/audit_coverage.py` rather than
-being re-summed a second time.
+No `api/` or `web/` implementation (empty placeholder directories). No model
+has been trained (Ridge/tree/forest/K-means are all the next phase). The
+2015-16 through 2018-19 enrollment years are not independently re-verified by
+`validate_full_load.py` (flagged explicitly in its JSON output, not silently
+assumed correct) — they reuse the already-proven generic parser from
+`scripts/audit_coverage.py` rather than being re-summed a second time.
 
 ## Environment facts, verified 2026-11-27
 
