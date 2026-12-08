@@ -1,0 +1,667 @@
+district_code,county_name,district_name
+01-0010,Atlantic,Absecon Public Schools District
+01-0110,Atlantic,Atlantic City School District
+01-0120,Atlantic,Atlantic County Vocational School District
+01-0125,Atlantic,Atlantic County Special Services School District
+01-0570,Atlantic,Brigantine Public School District
+01-0590,Atlantic,Buena Regional School District
+01-1300,Atlantic,Egg Harbor City School District
+01-1310,Atlantic,Egg Harbor Township School District
+01-1410,Atlantic,Estell Manor School District
+01-1540,Atlantic,Folsom Borough School District
+01-1690,Atlantic,Galloway Township Public School District
+01-1790,Atlantic,Greater Egg Harbor Regional High School District
+01-1940,Atlantic,Hamilton Township School District
+01-1960,Atlantic,Hammonton School District
+01-2680,Atlantic,Linwood City School District
+01-2910,Atlantic,Mainland Regional High School
+01-3020,Atlantic,Margate City School District
+01-3480,Atlantic,Mullica Township School District
+01-3720,Atlantic,Northfield City School District
+01-4180,Atlantic,Pleasantville Public School District
+01-4240,Atlantic,Port Republic School District
+01-4800,Atlantic,Somers Point School District
+01-5350,Atlantic,Ventnor City School District
+01-5760,Atlantic,Weymouth Township School District
+03-0040,Bergen,Allendale Public School District
+03-0080,Bergen,Alpine Public School District
+03-0285,Bergen,Bergen County Special Services School District
+03-0290,Bergen,Bergen County Vocational Technical School District
+03-0300,Bergen,Bergenfield Borough School District
+03-0440,Bergen,Bogota Public School District
+03-0740,Bergen,Carlstadt Public School District
+03-0745,Bergen,Carlstadt-East Rutherford Regional High School District
+03-0890,Bergen,Cliffside Park School District
+03-0930,Bergen,Closter Public School District
+03-0990,Bergen,Cresskill Public School District
+03-1070,Bergen,Demarest School District
+03-1130,Bergen,Dumont Public School District
+03-1230,Bergen,East Rutherford School District
+03-1270,Bergen,Edgewater School District
+03-1345,Bergen,Elmwood Park School District
+03-1360,Bergen,Emerson Public School District
+03-1370,Bergen,Englewood Public School District
+03-1380,Bergen,Englewood Cliffs School District
+03-1450,Bergen,Fair Lawn Public School District
+03-1470,Bergen,Fairview Public School District
+03-1550,Bergen,Fort Lee School District
+03-1580,Bergen,Franklin Lakes School District
+03-1700,Bergen,Garfield Public School District
+03-1760,Bergen,Glen Rock Public School District
+03-1860,Bergen,Hackensack School District
+03-2050,Bergen,Harrington Park School District
+03-2080,Bergen,Hasbrouck Heights School District
+03-2090,Bergen,Haworth Public School District
+03-2180,Bergen,Hillsdale School District
+03-2200,Bergen,Ho-Ho-Kus School District
+03-2620,Bergen,Leonia Public School District
+03-2710,Bergen,Little Ferry Public School District
+03-2740,Bergen,Lodi School District
+03-2860,Bergen,Lyndhurst Public School District
+03-2900,Bergen,Mahwah Township Public School District
+03-3060,Bergen,Maywood School District
+03-3170,Bergen,Midland Park School District
+03-3330,Bergen,Montvale Board Of Education School District
+03-3350,Bergen,Moonachie School District
+03-3550,Bergen,New Milford Public School District
+03-3600,Bergen,North Arlington School District
+03-3700,Bergen,Northern Highlands Regional High School District
+03-3710,Bergen,Northern Valley Regional High School District
+03-3730,Bergen,Northvale Public School District
+03-3740,Bergen,Norwood Public School District
+03-3760,Bergen,Oakland Public School District
+03-3850,Bergen,Old Tappan Public School District
+03-3870,Bergen,Oradell Public School District
+03-3910,Bergen,Palisades Park School District
+03-3930,Bergen,Paramus Public School District
+03-3940,Bergen,Park Ridge School District
+03-3960,Bergen,Pascack Valley Regional High School District
+03-4300,Bergen,Ramapo Indian Hills Regional High School District
+03-4310,Bergen,Ramsey School District
+03-4370,Bergen,Ridgefield School District
+03-4380,Bergen,Ridgefield Park Public School District
+03-4390,Bergen,Ridgewood Public School District
+03-4405,Bergen,River Dell Regional School District
+03-4410,Bergen,River Edge School District
+03-4430,Bergen,River Vale Public School District
+03-4470,Bergen,Rochelle Park School District
+03-4600,Bergen,Rutherford School District
+03-4610,Bergen,Saddle Brook School District
+03-4620,Bergen,Saddle River School District
+03-4845,Bergen,South  Bergen Jointure Commission School District
+03-4870,Bergen,South Hackensack School District
+03-5150,Bergen,Teaneck School District
+03-5160,Bergen,Tenafly Public School District
+03-5330,Bergen,Upper Saddle River School District
+03-5410,Bergen,Waldwick School District
+03-5430,Bergen,Wallington Boro School District
+03-5755,Bergen,Westwood Regional School District
+03-5830,Bergen,Wood-Ridge School District
+03-5880,Bergen,Woodcliff Lake School District
+03-5920,Bergen,Wyckoff Township Public School District
+05-0380,Burlington,Beverly City School District
+05-0475,Burlington,Bordentown Regional School District
+05-0600,Burlington,Burlington City Public School District
+05-0605,Burlington,Burlington County Special Services School District
+05-0610,Burlington,Burlington County Institute Of Technology School District
+05-0620,Burlington,Burlington Township School District
+05-0830,Burlington,Chesterfield Township School District
+05-0840,Burlington,Cinnaminson Township School District
+05-1030,Burlington,Delanco Township School District
+05-1060,Burlington,Delran Township School District
+05-1250,Burlington,Eastampton Township School District
+05-1280,Burlington,Edgewater Park Township School District
+05-1420,Burlington,Evesham Township School District
+05-1520,Burlington,Florence Township School District
+05-1910,Burlington,Hainesport Township School District
+05-2610,Burlington,Lenape Regional High School District
+05-2850,Burlington,Lumberton Township Board Of Education
+05-2960,Burlington,Mansfield Township School District
+05-3010,Burlington,Maple Shade School District
+05-3070,Burlington,Medford Lakes School District
+05-3080,Burlington,Medford Township School District
+05-3360,Burlington,Moorestown Township Public School District
+05-3430,Burlington,Mount Holly Township Public School District
+05-3440,Burlington,Mount Laurel Township School District
+05-3540,Burlington,New Hanover Township
+05-3650,Burlington,North Hanover Township School District
+05-3690,Burlington,Northern Burlington County Regional School District
+05-3920,Burlington,Palmyra Public School District
+05-4050,Burlington,Pemberton Township School District
+05-4320,Burlington,Rancocas Valley Regional High School District
+05-4450,Burlington,Riverside Township School District
+05-4460,Burlington,Riverton School District
+05-4740,Burlington,Shamong Township School District
+05-4930,Burlington,Southampton Township School District
+05-5010,Burlington,Springfield Township School District
+05-5130,Burlington,Tabernacle Township School District
+05-5720,Burlington,Westampton Township Public School District
+05-5805,Burlington,Willingboro Public School District
+05-5890,Burlington,Woodland Township School District
+07-0150,Camden,Audubon Public School District
+07-0190,Camden,Barrington School District
+07-0260,Camden,Bellmawr Public School District
+07-0330,Camden,Berlin Borough School District
+07-0340,Camden,Berlin Township School District
+07-0390,Camden,Black Horse Pike Regional School District
+07-0580,Camden,Brooklawn Public School District
+07-0680,Camden,Camden City School District
+07-0700,Camden,Camden County Technical School District
+07-0800,Camden,Cherry Hill School District
+07-0880,Camden,Clementon Elementary School District
+07-0940,Camden,Collingswood Public School District
+07-1255,Camden,Eastern Camden County Regional School District
+07-1720,Camden,Gibbsboro Elementary School District
+07-1770,Camden,Gloucester City Public School District
+07-1780,Camden,Gloucester Township Public Schools
+07-1799,Camden,"Kipp: Cooper Norcross, A New Jersey Nonprofit Corporation"
+07-1801,Camden,"Camden Prep, Inc."
+07-1802,Camden,"Mastery Schools Of Camden, Inc."
+07-1880,Camden,Haddon Heights School District
+07-1890,Camden,Haddon Township School District
+07-1900,Camden,Haddonfield School District
+07-2540,Camden,Laurel Springs School District
+07-2560,Camden,Lawnside School District
+07-2670,Camden,Lindenwold Public School District
+07-2890,Camden,Magnolia School District
+07-3110,Camden,Merchantville School District
+07-3420,Camden,Mt. Ephraim School District
+07-3770,Camden,Oaklyn Public School District
+07-4060,Camden,Pennsauken Township Board Of Education School District
+07-4110,Camden,Pine Hill School District
+07-4590,Camden,Runnemede Public School District
+07-4790,Camden,Somerdale School District
+07-5035,Camden,Sterling Regional School District
+07-5080,Camden,Stratford School District
+07-5400,Camden,Voorhees Township School District
+07-5560,Camden,Waterford Township School District
+07-5820,Camden,Winslow Township School District
+07-5900,Camden,Woodlynne School District
+09-0170,Cape May,Avalon School District
+09-0710,Cape May,Cape May City School District
+09-0715,Cape May,Cape May County Special Services School District
+09-0720,Cape May,Cape May County Technical High School District
+09-1080,Cape May,Dennis Township School District
+09-2820,Cape May,Lower Cape May Regional School District
+09-2840,Cape May,Lower Township Elementary School District
+09-3130,Cape May,Middle Township Public School District
+09-3680,Cape May,North Wildwood School District
+09-3780,Cape May,Ocean City School District
+09-5060,Cape May,Stone Harbor School District
+09-5340,Cape May,Upper Township School District
+09-5610,Cape May,West Cape May School District
+09-5790,Cape May,Wildwood City School District
+09-5800,Cape May,Wildwood Crest Borough School District
+09-5840,Cape May,Woodbine School District
+11-0540,Cumberland,Bridgeton City School District
+11-0950,Cumberland,Commercial Township School District
+11-0995,Cumberland,Cumberland County Board Of Vocational Education
+11-0997,Cumberland,Cumberland Regional School District
+11-1020,Cumberland,Deerfield Township School District
+11-1120,Cumberland,Downe Township School District
+11-1460,Cumberland,Fairfield Township School District
+11-1820,Cumberland,Greenwich Township School District
+11-2270,Cumberland,Hopewell Township School District
+11-2570,Cumberland,Lawrence Township School District
+11-3050,Cumberland,Maurice River Township School District
+11-3230,Cumberland,Millville School District
+11-5070,Cumberland,Stow Creek Township School District
+11-5300,Cumberland,Upper Deerfield Township School District
+11-5390,Cumberland,Vineland Public School District
+13-0250,Essex,Belleville Public School District
+13-0410,Essex,Bloomfield Township School District
+13-0660,Essex,Caldwell-West School District
+13-0760,Essex,Cedar Grove Township School District
+13-1210,Essex,East Orange School District
+13-1387,Essex,Essex Regional Educational Services Commission
+13-1390,Essex,Essex County Schools Of Technology
+13-1400,Essex,Essex Fells School District
+13-1465,Essex,Fairfield Public School District
+13-1750,Essex,Glen Ridge Public School District
+13-2330,Essex,Irvington Public School District
+13-2730,Essex,Livingston Board Of Education School District
+13-3190,Essex,Millburn Township School District
+13-3310,Essex,Montclair Public School District
+13-3570,Essex,Newark Public School District
+13-3630,Essex,North Caldwell School District
+13-3750,Essex,Nutley Public School District
+13-3880,Essex,Orange Board Of Education School District
+13-4530,Essex,Roseland School District
+13-4900,Essex,South Orange-Maplewood School District
+13-5370,Essex,Verona Public School District
+13-5630,Essex,West Essex Regional School District
+13-5680,Essex,West Orange Public Schools
+15-0860,Gloucester,Clayton Public School District
+15-0870,Gloucester,Clearview Regional High School District
+15-1100,Gloucester,Deptford Township Public School District
+15-1180,Gloucester,East Greenwich Township School District
+15-1330,Gloucester,Elk Township School District
+15-1590,Gloucester,Township Of Franklin School District
+15-1715,Gloucester,Gateway Regional High School District
+15-1730,Gloucester,Glassboro School District
+15-1774,Gloucester,Gloucester County Special Services School District
+15-1775,Gloucester,Gloucester County Vocational-Technical School District
+15-1830,Gloucester,Greenwich Township School District
+15-2070,Gloucester,Harrison Township School District
+15-2440,Gloucester,Kingsway Regional School District
+15-2750,Gloucester,Logan Township School District
+15-2990,Gloucester,Mantua Township School District
+15-3280,Gloucester,Monroe Township Public School District
+15-3490,Gloucester,National Park Boro School District
+15-4020,Gloucester,Paulsboro School District
+15-4140,Gloucester,Pitman Boro School District
+15-4880,Gloucester,South Harrison Township School District
+15-4940,Gloucester,Delsea Regional High School District
+15-5120,Gloucester,Swedesboro-Woolwich School District
+15-5500,Gloucester,Washington Township School District
+15-5590,Gloucester,Wenonah  Boro School District
+15-5620,Gloucester,West Deptford Township School District
+15-5740,Gloucester,Westville Boro Public School District
+15-5860,Gloucester,Woodbury City Public School District
+15-5870,Gloucester,Woodbury Heights Public School District
+17-0220,Hudson,Bayonne School District
+17-1200,Hudson,East Newark School District
+17-1850,Hudson,Guttenberg School District
+17-2060,Hudson,Harrison Public Schools
+17-2210,Hudson,Hoboken Public School District
+17-2295,Hudson,Hudson County Schools Of Technology School District
+17-2390,Hudson,Jersey City Public Schools
+17-2410,Hudson,Kearny
+17-3610,Hudson,North Bergen School District
+17-4730,Hudson,Secaucus School District
+17-5240,Hudson,Union City School District
+17-5580,Hudson,Weehawken Public School District
+17-5670,Hudson,West New York School District
+19-0020,Hunterdon,Alexandria Township School District
+19-0370,Hunterdon,Bethlehem Township School District
+19-0430,Hunterdon,Bloomsbury Borough School District
+19-0670,Hunterdon,Califon Borough School District
+19-0910,Hunterdon,Clinton-Glen Gardner School District
+19-0920,Hunterdon,Clinton Township School District
+19-1040,Hunterdon,Delaware Township School District
+19-1050,Hunterdon,Delaware Valley Regional High School District
+19-1160,Hunterdon,East Amwell Township School District
+19-1376,Hunterdon,South Hunterdon Regional School District
+19-1510,Hunterdon,Flemington-Raritan Regional School District
+19-1600,Hunterdon,Franklin Township School District
+19-1680,Hunterdon,Frenchtown Borough School District
+19-1970,Hunterdon,Hampton Borough School District
+19-2140,Hunterdon,High Bridge Borough School District
+19-2220,Hunterdon,Holland Township School District
+19-2300,Hunterdon,Hunterdon Central Regional High School District
+19-2308,Hunterdon,Hunterdon County Vocational School District
+19-2450,Hunterdon,Kingwood Township School District
+19-2590,Hunterdon,Lebanon Borough School District
+19-2600,Hunterdon,Lebanon Township School District
+19-3180,Hunterdon,Milford Borough School District
+19-3660,Hunterdon,North Hunterdon-Voorhees Regional High School District
+19-4350,Hunterdon,Readington Township School District
+19-5180,Hunterdon,Tewksbury Township School District
+19-5270,Hunterdon,Union Township School District
+21-1245,Mercer,East Windsor Regional School District
+21-1430,Mercer,Ewing Township School District
+21-1431,Mercer,Marie H. Katzenbach School For The Deaf
+21-1950,Mercer,Hamilton Township Public School District
+21-2280,Mercer,Hopewell Valley Regional School District
+21-2580,Mercer,Lawrence Township Public School District
+21-3103,Mercer,Mercer County Special Services School District
+21-3105,Mercer,Area Vocational Technical School District Of Mercer County
+21-4255,Mercer,Princeton Public School District
+21-5210,Mercer,Trenton Public School District
+21-5510,Mercer,Robbinsville Public School District
+21-5715,Mercer,West Windsor-Plainsboro Regional School District
+23-0750,Middlesex,Carteret Public School District
+23-0970,Middlesex,Cranbury Township School District
+23-1140,Middlesex,Dunellen Public School District
+23-1170,Middlesex,East Brunswick Township School District
+23-1290,Middlesex,Edison Township School District
+23-2150,Middlesex,Highland Park Boro School District
+23-2370,Middlesex,Jamesburg Public School District
+23-3120,Middlesex,Metuchen Public School District
+23-3140,Middlesex,Middlesex Borough School District
+23-3145,Middlesex,Educational Services Commission Of New Jersey
+23-3150,Middlesex,Middlesex County Vocational And Technical School District
+23-3220,Middlesex,Milltown School District
+23-3290,Middlesex,Monroe Township School District
+23-3530,Middlesex,New Brunswick School District
+23-3620,Middlesex,North Brunswick Township School District
+23-3845,Middlesex,Old Bridge Township School District
+23-4090,Middlesex,Perth Amboy Public School District
+23-4130,Middlesex,Piscataway Township School District
+23-4660,Middlesex,Sayreville School District
+23-4830,Middlesex,South Amboy School District
+23-4860,Middlesex,South Brunswick School District
+23-4910,Middlesex,South Plainfield School District
+23-4920,Middlesex,South River Public School District
+23-4970,Middlesex,Spotswood Public School District
+23-5850,Middlesex,Woodbridge Township School District
+25-0100,Monmouth,Asbury Park School District
+25-0180,Monmouth,Avon Boro School District
+25-0225,Monmouth,Bayshore Jointure Commission School District
+25-0270,Monmouth,Belmar Elementary School District
+25-0500,Monmouth,Bradley Beach School District
+25-0560,Monmouth,Brielle Boro School District
+25-0945,Monmouth,Colts Neck Township School District
+25-1000,Monmouth,Deal Boro School District
+25-1260,Monmouth,Eatontown Public School District
+25-1440,Monmouth,Fair Haven School District
+25-1490,Monmouth,Farmingdale Public School District
+25-1640,Monmouth,Freehold Borough School District
+25-1650,Monmouth,Freehold Regional High School District
+25-1660,Monmouth,Freehold Township School District
+25-2105,Monmouth,Hazlet Township Public School District
+25-2230,Monmouth,Holmdel Township School District
+25-2290,Monmouth,Howell Township Public School District
+25-2400,Monmouth,Keansburg School District
+25-2430,Monmouth,Keyport School District
+25-2720,Monmouth,Little Silver Boro School District
+25-2770,Monmouth,Long Branch Public School District
+25-2920,Monmouth,Manalapan-Englishtown Regional School District
+25-2930,Monmouth,Manasquan School District
+25-3030,Monmouth,Marlboro Township School District
+25-3040,Monmouth,Matawan-Aberdeen Regional School District
+25-3160,Monmouth,Middletown Township Public School District
+25-3200,Monmouth,Millstone Township School District
+25-3250,Monmouth,Monmouth Beach School District
+25-3255,Monmouth,Monmouth-Ocean Educational Services Commission School Distri
+25-3260,Monmouth,Monmouth County Vocational School District
+25-3270,Monmouth,Monmouth Regional High School
+25-3500,Monmouth,Neptune City School District
+25-3510,Monmouth,Neptune Township School District
+25-3810,Monmouth,Township Of Ocean School District
+25-3830,Monmouth,Oceanport School District
+25-4360,Monmouth,Red Bank Borough Public School District
+25-4365,Monmouth,Red Bank Regional School District
+25-4520,Monmouth,Roosevelt Borough Public School District
+25-4570,Monmouth,Rumson Borough School District
+25-4580,Monmouth,Rumson-Fair Haven Regional High School District
+25-4690,Monmouth,Sea Girt Borough School District
+25-4760,Monmouth,Shore Regional High School District
+25-4770,Monmouth,Shrewsbury Borough School District
+25-4980,Monmouth,Spring Lake Borough
+25-4990,Monmouth,Spring Lake Heights School District
+25-5185,Monmouth,Tinton Falls School District
+25-5230,Monmouth,Union Beach Public School District
+25-5310,Monmouth,Upper Freehold Regional School District
+25-5420,Monmouth,Wall Township Public School District
+25-5640,Monmouth,West Long Branch School District
+27-0450,Morris,Boonton Town Public School District
+27-0460,Morris,Boonton Township School District
+27-0630,Morris,Butler Public School District
+27-0785,Morris,School District Of The Chathams
+27-0820,Morris,Chester Township School District
+27-1090,Morris,Denville Township K-8 School District
+27-1110,Morris,Dover Public School District
+27-1190,Morris,East Hanover Township School District
+27-1530,Morris,Florham Park School District
+27-1990,Morris,Hanover Park Regional High School District
+27-2000,Morris,Hanover Township School District
+27-2010,Morris,Harding Township School District
+27-2380,Morris,Jefferson Township Public School District
+27-2460,Morris,Kinnelon School District
+27-2650,Morris,Lincoln Park School District
+27-2870,Morris,Madison Public School District
+27-3090,Morris,Mendham Borough School District
+27-3100,Morris,Mendham Township School District
+27-3240,Morris,Mine Hill Township School District
+27-3340,Morris,Montville Township School District
+27-3364,Morris,Educational Services Commission Of Morris County
+27-3365,Morris,Morris County Vocational School District
+27-3370,Morris,Morris Hills Regional School District
+27-3380,Morris,Morris Plains School District
+27-3385,Morris,Morris School District
+27-3410,Morris,Mount Arlington Public School District
+27-3450,Morris,Mount Olive Township School District
+27-3460,Morris,Mountain Lakes Public School District
+27-3520,Morris,Netcong School District
+27-3950,Morris,Parsippany-Troy Hills Township School District
+27-4000,Morris,Long Hill Township School District
+27-4080,Morris,Pequannock Township School District
+27-4330,Morris,Randolph Township School District
+27-4440,Morris,Riverdale School District
+27-4480,Morris,Rockaway Borough School District
+27-4490,Morris,Rockaway Township School District
+27-4560,Morris,Roxbury Township School District
+27-5520,Morris,Washington Township School District
+27-5660,Morris,West Morris Regional High School District
+27-5770,Morris,Wharton Borough School District
+29-0185,Ocean,Barnegat Township School District
+29-0210,Ocean,Bay Head Borough School District
+29-0230,Ocean,Beach Haven School District
+29-0320,Ocean,Berkeley Township School District
+29-0530,Ocean,Brick Township Public School District
+29-0770,Ocean,Central Regional School District
+29-1150,Ocean,Eagleswood Township School District
+29-2350,Ocean,Island Heights School District
+29-2360,Ocean,Jackson Township School District
+29-2480,Ocean,Lacey Township School District
+29-2500,Ocean,Lakehurst School District
+29-2520,Ocean,Lakewood Township School District
+29-2550,Ocean,Lavallette Borough School District
+29-2690,Ocean,Little Egg Harbor Township School District
+29-2760,Ocean,Long Beach Island School District
+29-2940,Ocean,Manchester Township School District
+29-3790,Ocean,Ocean County Vocational Technical School District
+29-3800,Ocean,Ocean Gate School District
+29-3820,Ocean,Ocean Township School District
+29-4105,Ocean,Pinelands Regional School District
+29-4190,Ocean,Plumsted Township School District
+29-4210,Ocean,Point Pleasant Borough School District
+29-4220,Ocean,Point Pleasant Beach School District
+29-4710,Ocean,Seaside Heights School District
+29-4950,Ocean,Southern Regional School District
+29-5020,Ocean,Stafford Township School District
+29-5190,Ocean,Toms River Regional School District
+29-5220,Ocean,Tuckerton Borough School District
+31-0420,Passaic,Bloomingdale School District
+31-0900,Passaic,Clifton Public School District
+31-1920,Passaic,Haledon Public School District
+31-2100,Passaic,Hawthorne Public School District
+31-2510,Passaic,Lakeland Regional High School District
+31-2700,Passaic,Little Falls Township Public School District
+31-3640,Passaic,North Haledon School District
+31-3970,Passaic,Passaic City School District
+31-3975,Passaic,Northern Region Educational Services Commission
+31-3980,Passaic,Passaic County Manchester Regional High School District
+31-3990,Passaic,Passaic Valley Regional High School District
+31-3995,Passaic,Passaic County Technical-Vocational School District
+31-4010,Passaic,Paterson Public School District
+31-4230,Passaic,Pompton Lakes School District
+31-4270,Passaic,Prospect Park Public School District
+31-4400,Passaic,Ringwood School District
+31-5200,Passaic,Totowa Public School District
+31-5440,Passaic,Wanaque School District
+31-5570,Passaic,Wayne Township Public School District
+31-5650,Passaic,West Milford Township Public School District
+31-5690,Passaic,Woodland Park School District
+33-0060,Salem,Alloway Twp School District
+33-1350,Salem,Elsinboro Township School District
+33-2800,Salem,The Lower Alloways Creek School District
+33-2950,Salem,Mannington Township School District
+33-3860,Salem,Oldmans Township School District
+33-4070,Salem,Penns Grove-Carneys Point Regional School District
+33-4075,Salem,Pennsville School District
+33-4150,Salem,Pittsgrove Township School District
+33-4280,Salem,Quinton Township School District
+33-4630,Salem,Salem City School District
+33-4635,Salem,Salem County Special Services School District
+33-4640,Salem,Salem County Vocational Technical School District
+33-5320,Salem,Upper Pittsgrove Twp School District
+33-5910,Salem,Woodstown-Pilesgrove Regional School District
+35-0240,Somerset,Bedminster Township Public School District
+35-0350,Somerset,Bernards Township School District
+35-0490,Somerset,Bound Brook School District
+35-0510,Somerset,Branchburg Township School District
+35-0555,Somerset,Bridgewater-Raritan Regional School District
+35-1610,Somerset,Franklin Township Public School District
+35-1810,Somerset,Green Brook Township Public School District
+35-2170,Somerset,Hillsborough Township Public School District
+35-3000,Somerset,Manville School District
+35-3320,Somerset,Montgomery Township School District
+35-3670,Somerset,North Plainfield School District
+35-4805,Somerset,Somerset County Educational Services Commission School Distr
+35-4810,Somerset,Somerset County Vocational And Technical School District
+35-4815,Somerset,Somerset Hills Regional School District
+35-4820,Somerset,Somerville Public School District
+35-4850,Somerset,South Bound Brook Public School District
+35-5470,Somerset,Warren Township School District
+35-5540,Somerset,Watchung Borough School District
+35-5550,Somerset,Watchung Hills Regional High School District
+37-0090,Sussex,Andover Regional School District
+37-0640,Sussex,Byram Township School District
+37-1560,Sussex,Frankford Township Consolidated School District
+37-1570,Sussex,Franklin Borough School District
+37-1630,Sussex,Fredon Township School District
+37-1800,Sussex,Green Township School District
+37-1930,Sussex,Hamburg School District
+37-1980,Sussex,Hampton Township School District
+37-2030,Sussex,Hardyston Township School District
+37-2165,Sussex,High Point Regional High School District
+37-2240,Sussex,Hopatcong Borough School District
+37-2465,Sussex,Kittatinny Regional School District
+37-2490,Sussex,Lafayette Township School District
+37-2615,Sussex,Lenape Valley Regional High School District
+37-3300,Sussex,Montague Township School District
+37-3590,Sussex,Newton Public School District
+37-3840,Sussex,Ogdensburg Borough School District
+37-4650,Sussex,Sandyston-Walpack Consolidated School District
+37-4960,Sussex,Sparta Township Public School District
+37-5030,Sussex,Stanhope School District
+37-5040,Sussex,Stillwater Township School District
+37-5100,Sussex,Sussex-Wantage Regional School District
+37-5105,Sussex,Sussex County Educational Services Commission
+37-5110,Sussex,Sussex County Technical School District
+37-5360,Sussex,Vernon Township School District
+37-5435,Sussex,Wallkill Valley Regional High School
+39-0310,Union,Berkeley Heights School District
+39-0850,Union,Clark Township Public School District
+39-0980,Union,Cranford Public School District
+39-1320,Union,Elizabeth Public Schools
+39-1710,Union,Garwood Boro
+39-2190,Union,Hillside Public School District
+39-2420,Union,Kenilworth School District
+39-2660,Union,Linden Public School District
+39-3395,Union,Morris-Union Jointure Commission School District
+39-3470,Union,Mountainside School District
+39-3560,Union,New Providence School District
+39-4160,Union,Plainfield Public School District
+39-4290,Union,Rahway Public School District
+39-4540,Union,Roselle Public School District
+39-4550,Union,Roselle Park Public School District
+39-4670,Union,Scotch Plains-Fanwood School District
+39-5000,Union,Springfield Public School District
+39-5090,Union,Summit Public School District
+39-5245,Union,Union County Educational Services Commission
+39-5260,Union,Union County Vocational-Technical School District
+39-5290,Union,Township Of Union School District
+39-5730,Union,Westfield Public School District
+39-5810,Union,Winfield Township
+41-0030,Warren,Allamuchy Township School District
+41-0070,Warren,Alpha Borough School District
+41-0280,Warren,Belvidere School District
+41-0400,Warren,Blairstown Elementary Township School District
+41-1620,Warren,Franklin Township School District
+41-1670,Warren,Frelinghuysen Township School District
+41-1785,Warren,Great Meadows Regional School District
+41-1840,Warren,Greenwich Township School District
+41-1870,Warren,Hackettstown Public School District
+41-2040,Warren,Harmony Township School District
+41-2250,Warren,Hope Township School District
+41-2470,Warren,Knowlton Township School District
+41-2790,Warren,Lopatcong Township School District
+41-2970,Warren,Mansfield Township Elementary School District
+41-3675,Warren,North Warren Regional
+41-3890,Warren,Oxford Township School District
+41-4100,Warren,Phillipsburg School District
+41-4200,Warren,Pohatcong Township School District
+41-5460,Warren,Warren County Vocational Technical School
+41-5465,Warren,Warren Hills Regional School District
+41-5480,Warren,Washington Borough School District
+41-5530,Warren,Washington Township School District
+41-5780,Warren,White Township Consolidated School District
+80-6010,Charters,Academy Charter High School
+80-6013,Charters,Bergen Arts And Science Charter School
+80-6017,Charters,Foundation Academy Charter School
+80-6018,Charters,Central Jersey College Prep Charter School
+80-6020,Charters,Pride Academy Charter School District
+80-6021,Charters,Community Charter School Of Paterson
+80-6022,Charters,Burch Charter School Of Excellence
+80-6025,Charters,Paul Robeson Charter School For The Humanities
+80-6026,Charters,Riverbank Charter School Of Excellence
+80-6028,Charters,Vineland Public Charter School
+80-6029,Charters,Newark Educators Community Charter School
+80-6030,Charters,The Ethical Community Charter School School Distirct
+80-6032,Charters,Academy For Urban Leadership Charter School
+80-6033,Charters,The Barack Obama Green Charter High School District
+80-6036,Charters,Hoboken Dual Language Charter School
+80-6041,Charters,Hatikvah International Academy Charter School
+80-6053,Charters,Great Oaks Legacy Charter School
+80-6058,Charters,Roseville Community Charter School
+80-6060,Charters,Atlantic Community Charter School
+80-6064,Charters,Dr Lena Edwards Academic Charter School
+80-6069,Charters,Millville Public Charter School District
+80-6076,Charters,Benjamin Banneker Preparatory Charter School
+80-6079,Charters,John P Holland Charter School School District
+80-6080,Charters,Passaic Arts And Science Charter School
+80-6081,Charters,Thomas Edison Energysmart Charter School
+80-6082,Charters,Beloved Community Charter
+80-6086,Charters,Hope Community Charter School
+80-6089,Charters,Compass Academy Charter School
+80-6093,Charters,Jersey City Global Charter School
+80-6094,Charters,Phillip'S Academy Charter School
+80-6096,Charters,Paterson Arts And Science Charter School
+80-6099,Charters,Link Community Charter School
+80-6100,Charters,Bridgeton Public Charter School
+80-6101,Charters,College Achieve Central Charter School
+80-6102,Charters,Cresthaven Academy Charter School
+80-6103,Charters,Empowerment Academy Charter School
+80-6104,Charters,Principle Academy Charter School
+80-6105,Charters,Hudson Arts And Science Charter School
+80-6106,Charters,Philip'S Academy Charter School Of Paterson
+80-6107,Charters,Camden'S Promise Charter School
+80-6109,Charters,Lead Charter School
+80-6183,Charters,Trenton Stem-To-Civics Charter School
+80-6230,Charters,Classical Academy Charter School Of Clifton
+80-6320,Charters,Discovery Charter School
+80-6410,Charters,East Orange Community Charter School
+80-6420,Charters,Elysian Charter School
+80-6430,Charters,Englewood On The Palisades Charter School
+80-6635,Charters,Greater Brunswick Charter School
+80-6665,Charters,Gray Charter School
+80-6720,Charters,Hoboken Charter School District
+80-6740,Charters,Hope Academy Charter School
+80-6810,Charters,International Charter School Of Trenton
+80-6910,Charters,Jersey City Community Charter School
+80-6915,Charters,Jersey City Golden Door Charter School
+80-7021,Charters,People'S Achieve Community Charter School
+80-7109,Charters,Leap Academy University Charter School
+80-7115,Charters,The Learning Community Charter School
+80-7210,Charters,Marion P. Thomas Charter School
+80-7290,Charters,New Horizons Community Charter School
+80-7320,Charters,North Star Academy Charter School
+80-7325,Charters,Team Academy Charter School
+80-7410,Charters,Chartertech High School For The Performing Arts
+80-7500,Charters,Pace Charter School Of Hamilton
+80-7503,Charters,Paterson Charter School For Science And Technology
+80-7540,Charters,Princeton Charter School
+80-7600,Charters,The Queen City Academy Charter School District
+80-7720,Charters,Red Bank Charter School
+80-7727,Charters,Ridge And Valley Charter School
+80-7730,Charters,Robert Treat Academy Charter School
+80-7735,Charters,Maria L. Varisco-Rogers Charter School
+80-7830,Charters,Soaring Heights Charter School
+80-7850,Charters,Sussex County Technology Charter School
+80-7890,Charters,Teaneck Community Charter School
+80-7891,Charters,College Achieve Greater Asbury Park Charter School Distr
+80-7892,Charters,College Achieve Paterson Charter School
+80-7893,Charters,Ocean Academy Charter School
+80-7895,Charters,Achievers Early College Prep Charter School
+80-7896,Charters,Middlesex County Stem Charter School
+80-7897,Charters,Creativity Colaboratory Charter School
+80-7898,Charters,Kindle Education Public Charter School
+80-7899,Charters,Brilla New Jersey Charter School
+80-7902,Charters,Mccorristin Charter School District
+80-8010,Charters,Union County Teams Charter School-High School/College La
+80-8050,Charters,Unity Charter School
+80-8060,Charters,University Academy Charter High School
+80-8140,Charters,The Village Charter School

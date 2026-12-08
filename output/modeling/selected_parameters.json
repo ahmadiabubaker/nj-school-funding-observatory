@@ -1,0 +1,13 @@
+{
+  "decision_tree": {
+    "max_depth": 5,
+    "min_samples_leaf": 10
+  },
+  "random_forest": {
+    "max_depth": null,
+    "min_samples_leaf": 5
+  },
+  "ridge": {
+    "alpha": 1.0
+  }
+}

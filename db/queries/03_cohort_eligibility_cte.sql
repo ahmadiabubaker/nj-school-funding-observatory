@@ -2,13 +2,9 @@
 -- rate, and primary-cohort eligibility per district-year.
 --
 -- Primary cohort = observed-grade weighted proficiency among grade 3-8
--- All Students cells (not the complete-grade rule, which selects partly on
--- low outcomes -- see docs/data_evaluation.md "2019 comparability and target
--- definition"). The 0.50 observed-grade-share and 100-valid-score thresholds
--- below are CANDIDATES carried from the proposal, not yet frozen; they must
--- be checked on 2019/2022/2023 development data and recorded in
--- docs/decisions.md before any model is fit. Do not treat this query's
--- eligibility flag as final until that freeze is recorded.
+-- All Students cells. The frozen rule requires at least 50% of reported
+-- grades observed, at least 100 valid scores, and an officially verified
+-- regular-operating district (see docs/decisions.md).
 --
 -- "Reported" means the district has a row at all for that grade in the
 -- source (whether or not the cell was suppressed); a K-5 district, for
@@ -45,15 +41,17 @@ district_year_coverage AS (
     GROUP BY district_code, school_year
 )
 SELECT
-    district_code,
+    c.district_code,
     school_year,
     grades_observed,
     grades_reported,
     ROUND(grades_observed::numeric / NULLIF(grades_reported, 0), 3) AS observed_grade_share,
     total_valid_scores,
     ROUND(weighted_math_rate, 3) AS weighted_math_rate,
-    (grades_observed::numeric / NULLIF(grades_reported, 0) >= 0.50
-        AND COALESCE(total_valid_scores, 0) >= 100) AS primary_cohort_candidate,
+    (d.type_verified AND d.district_type = 'regular_operating'
+        AND grades_observed::numeric / NULLIF(grades_reported, 0) >= 0.50
+        AND COALESCE(total_valid_scores, 0) >= 100) AS primary_cohort_eligible,
     (grades_reported > 0 AND grades_observed = grades_reported) AS complete_grade_district
-FROM district_year_coverage
-ORDER BY school_year, district_code;
+FROM district_year_coverage c
+JOIN district d ON d.district_code = c.district_code
+ORDER BY school_year, c.district_code;

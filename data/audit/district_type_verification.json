@@ -20,13 +20,13 @@
     },
     {
       "edition_year": 2024,
-      "path": "data\\raw\\district_type\\2024\\TGES_Zip\\CSG1.CSV",
+      "path": "data\\raw\\district_type\\2024\\files\\CSG1.CSV",
       "url": "https://nj.gov/education/guide/docs/2024/TGES24_Zipped.zip",
       "label": "TGES 2024 CSG1"
     },
     {
       "edition_year": 2025,
-      "path": "data\\raw\\district_type\\2025\\TGES2025_Zipped\\CSG1.CSV",
+      "path": "data\\raw\\district_type\\2025\\files\\CSG1.CSV",
       "url": "https://www.nj.gov/education/guide/docs/2025/TGES2025_Zipped.zip",
       "label": "TGES 2025 CSG1"
     }

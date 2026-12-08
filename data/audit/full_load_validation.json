@@ -91,22 +91,19 @@
     },
     "2019": {
       "*": 168,
-      "10": 20,
       "N": 19
     },
     "2022": {
-      "*": 474,
-      "10": 37
+      "*": 474
     },
     "2023": {
-      "*": 391,
-      "10": 34
+      "*": 391
     },
     "2024": {
-      "*": 319,
-      "10": 39
+      "*": 319
     }
   },
+  "numeric_rates_misclassified_as_suppressed": 0,
   "canonical_aid_version_check": {
     "ambiguous_fiscal_years": []
   },

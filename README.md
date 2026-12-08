@@ -1,8 +1,8 @@
 # New Jersey School Funding Observatory
 
 CS 210 final project. Abubaker Ahmadi (aa4095) and Sohaila Elkhateeb (sse64).
-Project state, scope, and standing decisions are tracked in `CLAUDE.md` and
-`docs/decisions.md` — read those first.
+Implementation decisions and validation evidence are tracked in
+`docs/decisions.md` and `data/audit/`.
 
 ## Prerequisites
 
@@ -143,11 +143,13 @@ docker exec -i njfo_db psql -U njfo -d njfo -f /dev/stdin < db/queries/03_cohort
 docker exec -i njfo_db psql -U njfo -d njfo -f /dev/stdin < db/queries/04_aid_enrollment_full_outer.sql
 ```
 
-Saved output from the last run is under `data/audit/query_output/`, against
-the full historical load. Query 2 (LAG/RANK year-over-year) shows real
+Saved tab-separated result rows from the last run are under
+`data/audit/query_output/`, against the full historical load; regenerate them
+with `./.venv/Scripts/python.exe -m scripts.refresh_query_outputs`. Query 2
+(LAG/RANK consecutive-year) shows real
 changes now that multiple aid years are loaded (e.g. district `07-0680`
 FY2017: $31,317.52 vs. $30,110.57 the prior year, ranked #1 statewide that
-year).
+year). The FY2016 source was projected, so that comparison is descriptive.
 
 ## Entity-relationship diagram
 
@@ -211,7 +213,7 @@ no independent per-pupil operating cost). Zero type changes detected for any
 code across the 5 editions it appears in. Full report:
 `data/audit/district_type_verification.json`.
 
-**Cohort definition** (`analysis/cohort.py`): candidate rule (>=50% of
+**Cohort definition** (`analysis/cohort.py`): frozen rule (>=50% of
 reported grade-3-8 rows observed, >=100 observed valid scores, officially
 verified regular-operating only) assessed on development years 2019/2022/
 2023 only -- the full sensitivity grid is in
@@ -221,7 +223,7 @@ share is the dominant driver of selection bias (mean low-income falls from
 floor moves it much less), which is why the 50%/100 rule is not simply "the
 strictest cleanest rule" -- see `docs/decisions.md` for the frozen
 reasoning. The frozen analysis table has one row per district-year with an
-eligibility flag: 2,976 rows total, 2,253 eligible, and zero duplicate
+eligibility flag: 2,976 rows total, 2,264 eligible, and zero duplicate
 `(district_code, school_year)` pairs. It is
 `data/audit/analysis_dataset.csv`. The per-year exclusion audit
 (`data/audit/cohort_exclusion_audit.json`) shows the inclusive cohort has a
@@ -244,31 +246,80 @@ CPI series was available to this phase, stated rather than faked); 2023
 math outcome vs. low-income share colored by cohort inclusion; math outcome
 distribution by verified district type.
 
-**Frozen for the next (modeling) phase**, recorded in `docs/decisions.md`:
+**Frozen analysis contract**, recorded in `docs/decisions.md`:
 population = verified regular-operating districts meeting the frozen
 50%/100 rule; target = valid-score-weighted mean of observed grade 3-8 All
 Students math cells; features = low-income/English-learner/disability %
 (same-year, retrospective), enrollment (same-year fall count), aid and
 spending per pupil (prior fiscal year), and the reported grade 3-8 test
-pattern (retrospective grade-mix adjustment). The ML phase must report a
-six-reported-grades sensitivity alongside the primary cohort. Split = train
-2019/2022/2023, confirm
-2024, final-score 2025 once. 2025 has already been examined for aggregate
-schema/coverage in prior audits -- disclosed, not hidden -- but nothing in
-this phase used 2025 to pick a threshold or a feature.
+pattern (retrospective grade-mix adjustment). The model outputs include an
+all-six-reported-grades sensitivity alongside the primary cohort. Split =
+train 2019/2022/2023, confirm 2024, then evaluate 2025 with the fixed
+configuration. Earlier source audits examined 2025 aggregate coverage; the
+model configuration was selected using development years only.
 
-## API, frontend, and modeling
+## Models and local dashboard
 
-Not yet implemented (`api/`, `web/` are empty placeholders; no model has
-been trained). See `docs/project_plan.md`, "Work schedule and acceptance
-gates," for the planned build order.
+The retrospective modeling code lives in `modeling/`, separately from the
+database loaders in `scripts/`. It uses the frozen `data/audit/analysis_dataset.csv`
+created by `analysis/run_analysis.py`. The dashboard API serves small saved
+analysis files; PostgreSQL remains the graded, reproducible source database.
+The submission ZIP already contains the read-only analysis snapshots. To run
+the dashboard after extracting the ZIP, create a Python 3.13 environment,
+install `requirements.txt`, and start the API from the extracted project root:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8765
+```
+
+To regenerate the saved data and figures from the full historical PostgreSQL
+load, run:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/run_analysis.py
+.\.venv\Scripts\python.exe -m analysis.build_snapshot
+.\.venv\Scripts\python.exe -m modeling.run_models
+.\.venv\Scripts\python.exe -m modeling.validate_results
+.\.venv\Scripts\python.exe -m modeling.censoring_bounds
+```
+
+The ZIP excludes the original NJDOE workbooks because they are large. Their
+original names, source pages, file sizes, and checksums are recorded in
+`data/manifest.csv` and `data/extracted_manifest.csv`; place the downloaded
+files in the paths described by `data/README.md` before rebuilding PostgreSQL.
+Then run `./.venv/Scripts/python.exe scripts/extract_raw_archives.py` and
+`./.venv/Scripts/python.exe scripts/verify_manifests.py`. The latter must
+report zero problems before loading.
+
+Open `http://127.0.0.1:8765/`. The dashboard uses a small local HTML/CSS/
+JavaScript client so a Node build is not required. Its API endpoints include
+`/health`, `/api/summary`, `/api/districts`, `/api/districts/{code}`,
+`/api/peers/{code}`, `/api/models`, and `/api/scenario/{code}`. The scenario
+shows only an illustrative change to an at-risk weight component using the
+FY2026 EAR's **recommended** elementary base amount; it is not an official
+adequacy budget, equalization aid, or aid forecast.
+
+The model comparison, grouped development CV, one-year confirmation, held-out
+2025 results, paired bootstrap intervals, error slices, sensitivities, and
+K-means evidence are under `output/modeling/`. `validation.json` should show
+`"validation_passed": true`. The context models use same-year SPR need and
+grade-pattern information, so the analysis is retrospective and associational.
+The prior-outcome reference uses more information than the context models.
+Peer suggestions are ranked within each K-means group by distance on the
+saved, standardized clustering features, including student-need shares.
+`censoring_bounds_2025.json` records the fixed-test-cohort check for reported
+`<10%` cells with valid-score counts.
+
+The parser regression test runs with
+`./.venv/Scripts/python.exe -m unittest discover -s tests -v`.
 
 ## What this project never does
 
 - Never writes to or overwrites anything under `data/raw/`. Loaders only
   read from there; parsed output lives in the database.
-- The API (once built) never parses source workbooks or trains models on a
-  request; it serves precomputed results with parameterized, read-only
-  queries.
+- The API never parses source workbooks or trains models on a request; it
+  serves precomputed, read-only snapshot files.
 - No secrets in the repository. `.env` is gitignored; `.env.example` has
   placeholder values only.

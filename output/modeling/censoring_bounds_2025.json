@@ -1,0 +1,42 @@
+{
+  "scope": "fixed 2025 test cohort; forest predictions unchanged",
+  "districts": 452,
+  "districts_with_censored_cells": 96,
+  "censored_cells_with_valid_scores": 122,
+  "observed_target_rmse": 9.600206432250793,
+  "scenarios": [
+    {
+      "scenario": "lower_0",
+      "assumed_censored_rate": 0.0,
+      "n": 452,
+      "rmse": 9.537341340595368,
+      "mae": 7.526555757392205,
+      "r2": 0.733029343452299,
+      "mean_error": -5.11190176232925
+    },
+    {
+      "scenario": "midpoint_5",
+      "assumed_censored_rate": 5.0,
+      "n": 452,
+      "rmse": 9.454616276173233,
+      "mae": 7.435111288174037,
+      "r2": 0.7305209362958378,
+      "mean_error": -5.300847952556763
+    },
+    {
+      "scenario": "upper_9_9",
+      "assumed_censored_rate": 9.9,
+      "n": 452,
+      "rmse": 9.39802529605888,
+      "mae": 7.36003622174011,
+      "r2": 0.7268041582354716,
+      "mean_error": -5.486015218979726
+    }
+  ],
+  "limitations": [
+    "Only <10% cells with published valid-score counts are bounded.",
+    "Fewer than 10 testers and blank cells have no usable denominator and remain excluded.",
+    "Training-year * combines suppression reasons, so these bounds apply only to 2025.",
+    "This changes the target on a fixed cohort; it is not a retrained-model comparison."
+  ]
+}

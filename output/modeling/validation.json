@@ -1,0 +1,10 @@
+{
+  "validation_passed": true,
+  "problems": [],
+  "test_districts": 452,
+  "selected_model": "random_forest",
+  "test_cluster_sizes": {
+    "0": 346,
+    "1": 106
+  }
+}

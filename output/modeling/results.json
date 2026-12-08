@@ -1,0 +1,162 @@
+{
+  "analysis_type": "retrospective, associational; not a school-quality ranking",
+  "seed": 42,
+  "training_years": [
+    2019,
+    2022,
+    2023
+  ],
+  "confirmation_year": 2024,
+  "held_out_test_year": 2025,
+  "train_n": 1358,
+  "confirmation_n": 454,
+  "test_n": 452,
+  "primary_model_selected_by_grouped_cv": "random_forest",
+  "selected_parameters": {
+    "ridge": {
+      "alpha": 1.0
+    },
+    "decision_tree": {
+      "max_depth": 5,
+      "min_samples_leaf": 10
+    },
+    "random_forest": {
+      "max_depth": null,
+      "min_samples_leaf": 5
+    }
+  },
+  "metrics": [
+    {
+      "split": "confirmation",
+      "model": "training_mean",
+      "n": 454,
+      "rmse": 17.25596382453527,
+      "mae": 14.361251827498533,
+      "r2": -0.0003155395823337681,
+      "mean_error": 0.30647682303704954
+    },
+    {
+      "split": "confirmation",
+      "model": "student_need_only",
+      "n": 454,
+      "rmse": 9.132062207924376,
+      "mae": 7.22886637149233,
+      "r2": 0.719846343777439,
+      "mean_error": -1.6141679652655458
+    },
+    {
+      "split": "confirmation",
+      "model": "ridge",
+      "n": 454,
+      "rmse": 8.886189651898563,
+      "mae": 6.979428885008228,
+      "r2": 0.7347290284929456,
+      "mean_error": -1.9401217196592446
+    },
+    {
+      "split": "confirmation",
+      "model": "decision_tree",
+      "n": 454,
+      "rmse": 8.501256865114073,
+      "mae": 6.676431784044675,
+      "r2": 0.7572133239316354,
+      "mean_error": -2.4390705924655114
+    },
+    {
+      "split": "confirmation",
+      "model": "random_forest",
+      "n": 454,
+      "rmse": 7.3830678985860185,
+      "mae": 5.720919980238592,
+      "r2": 0.8168814684204837,
+      "mean_error": -2.8591439932586167
+    },
+    {
+      "split": "confirmation",
+      "model": "grade_pattern_reference",
+      "n": 454,
+      "rmse": 17.12441090063986,
+      "mae": 14.240380348496323,
+      "r2": 0.014878375095974894,
+      "mean_error": 0.2734017851128899
+    },
+    {
+      "split": "confirmation",
+      "model": "lagged_outcome_reference",
+      "n": 454,
+      "rmse": 4.3459639083788995,
+      "mae": 3.1917518873415687,
+      "r2": 0.9365501203176462,
+      "mean_error": -1.467138636568821
+    },
+    {
+      "split": "test",
+      "model": "training_mean",
+      "n": 452,
+      "rmse": 17.63683775095064,
+      "mae": 14.514664694286617,
+      "r2": -0.015616055445238697,
+      "mean_error": -2.1869638881839397
+    },
+    {
+      "split": "test",
+      "model": "student_need_only",
+      "n": 452,
+      "rmse": 10.817201676249812,
+      "mae": 8.792857856653319,
+      "r2": 0.6179519634386739,
+      "mean_error": -6.543017735420029
+    },
+    {
+      "split": "test",
+      "model": "ridge",
+      "n": 452,
+      "rmse": 10.254660389196768,
+      "mae": 8.196856885659473,
+      "r2": 0.6566550352506745,
+      "mean_error": -5.9521889180830785
+    },
+    {
+      "split": "test",
+      "model": "decision_tree",
+      "n": 452,
+      "rmse": 10.459739605384618,
+      "mae": 8.134200788961838,
+      "r2": 0.6427848543416854,
+      "mean_error": -5.920807676878049
+    },
+    {
+      "split": "test",
+      "model": "random_forest",
+      "n": 452,
+      "rmse": 9.600206432250793,
+      "mae": 7.630088538547746,
+      "r2": 0.6990812410919629,
+      "mean_error": -6.142755138056686
+    },
+    {
+      "split": "test",
+      "model": "grade_pattern_reference",
+      "n": 452,
+      "rmse": 17.524442009817363,
+      "mae": 14.379749613400397,
+      "r2": -0.002712700394607692,
+      "mean_error": -2.1684475965252594
+    },
+    {
+      "split": "test",
+      "model": "lagged_outcome_reference",
+      "n": 450,
+      "rmse": 4.22194723374792,
+      "mae": 3.297001667479443,
+      "r2": 0.9415167800258485,
+      "mean_error": -2.335007122676235
+    }
+  ],
+  "selected_k": 2,
+  "limitations": [
+    "same-year SPR need and grade-pattern features make this retrospective",
+    "reported grade rates are suppressed and the grade mix differs by district",
+    "aid and spending are associations, not causal effects"
+  ]
+}

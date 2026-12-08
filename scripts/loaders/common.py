@@ -231,7 +231,9 @@ def parse_rate(raw: object) -> tuple[Optional[float], Optional[str]]:
     if raw is None or (isinstance(raw, str) and raw.strip() == ""):
         return None, "<blank>"
     text = str(raw).strip()
-    if norm(text) in {norm(t) for t in SUPPRESSION_TOKENS}:
+    # Match complete tokens. Stripping punctuation would make "<10%" collide
+    # with a real numeric score of 10%.
+    if text.casefold() in SUPPRESSION_TOKENS:
         return None, text
     pct = parse_pct(text)
     if pct is None:

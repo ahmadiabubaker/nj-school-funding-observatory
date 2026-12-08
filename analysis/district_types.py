@@ -63,9 +63,9 @@ EDITIONS = [
      "https://nj.gov/education/guide/docs/2020_TGES.zip", "TGES 2020 CSG1"),
     (2022, ROOT / "data/raw/tges/2022/files/CSG1.CSV",
      "https://nj.gov/education/guide/docs/2022_TGES.zip", "TGES 2022 CSG1"),
-    (2024, ROOT / "data/raw/district_type/2024/TGES_Zip/CSG1.CSV",
+    (2024, ROOT / "data/raw/district_type/2024/files/CSG1.CSV",
      "https://nj.gov/education/guide/docs/2024/TGES24_Zipped.zip", "TGES 2024 CSG1"),
-    (2025, ROOT / "data/raw/district_type/2025/TGES2025_Zipped/CSG1.CSV",
+    (2025, ROOT / "data/raw/district_type/2025/files/CSG1.CSV",
      "https://www.nj.gov/education/guide/docs/2025/TGES2025_Zipped.zip", "TGES 2025 CSG1"),
 ]
 

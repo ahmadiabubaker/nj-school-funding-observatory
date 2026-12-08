@@ -224,6 +224,15 @@ def main() -> int:
         bucket = report["suppression_by_year"].setdefault(str(school_year), {})
         bucket[reason] = bucket.get(reason, 0) + 1
 
+    numeric_rates_suppressed = fetch_one(conn, """
+        SELECT COUNT(*) FROM assessment_math_grade
+        WHERE suppression_reason IS NOT NULL
+          AND raw_rate_text ~ '^[[:space:]]*[0-9]+([.][0-9]+)?%?[[:space:]]*$'
+    """)[0]
+    report["numeric_rates_misclassified_as_suppressed"] = numeric_rates_suppressed
+    if numeric_rates_suppressed:
+        failures.append(f"numeric_rates_misclassified_as_suppressed = {numeric_rates_suppressed}")
+
     # --- canonical aid version ambiguity check (generalizes to every year) --
     ambiguous_versions = fetch_all(conn, """
         SELECT fiscal_year, array_agg(DISTINCT publication_version ORDER BY publication_version)

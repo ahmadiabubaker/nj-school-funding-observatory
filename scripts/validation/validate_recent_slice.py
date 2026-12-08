@@ -132,6 +132,14 @@ def main() -> int:
             GROUP BY suppression_reason ORDER BY COUNT(*) DESC
         """).fetchall()),
     }
+    numeric_rates_suppressed = fetch_one(conn, """
+        SELECT COUNT(*) FROM assessment_math_grade
+        WHERE school_year = 2025 AND suppression_reason IS NOT NULL
+          AND raw_rate_text ~ '^[[:space:]]*[0-9]+([.][0-9]+)?%?[[:space:]]*$'
+    """)[0]
+    report["numeric_rates_misclassified_as_suppressed"] = numeric_rates_suppressed
+    if numeric_rates_suppressed:
+        failures.append(f"numeric_rates_misclassified_as_suppressed = {numeric_rates_suppressed}")
 
     # Ambiguous canonical-aid-version check: fail if any fiscal year has more
     # than one distinct publication_version whose label contains "rev".
