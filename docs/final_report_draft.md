@@ -77,9 +77,9 @@ We fixed poverty-quintile cutpoints on development years before applying them to
 
 ## Implementation
 
-We built a FastAPI service and a small responsive HTML/CSS/JavaScript dashboard. It reads saved, validated analysis snapshots, while the graded PostgreSQL database remains reproducible from raw NJDOE files and SQL migrations. Search, district profiles, trends, peers, model metrics, and a weight sensitivity panel work locally. We also built a static version from the same snapshots for GitHub Pages, so a public demo does not require managed cloud PostgreSQL or a paid API server.
+We built a FastAPI service and a small responsive HTML/CSS/JavaScript dashboard. It reads saved, validated analysis snapshots, while the graded PostgreSQL database remains reproducible from raw NJDOE files and SQL migrations. Search, district profiles, trends, peers, model metrics, and a weight sensitivity panel work locally. The same dashboard is live at https://ahmadiabubaker.github.io/nj-school-funding-observatory/. Its static GitHub Pages build does not require managed cloud PostgreSQL or a paid API server.
 
-District search uses code-keyed 2024-25 enrollment names. Profiles show reported values, the 2025 forest estimate, and a descriptive peer group. The model panel displays all seven comparisons with sample sizes and metrics. API requests read precomputed CSV snapshots and never train models; no credentials are placed in client JavaScript. The manifest documents the workbooks required for a full Docker/PostgreSQL rebuild.
+District search uses code-keyed 2024-25 enrollment names. Profiles show reported values, the 2025 forest estimate, and a descriptive peer group. The model panel displays all seven comparisons with sample sizes and metrics. The local API reads precomputed CSV snapshots; the hosted build reads an exported JSON snapshot. Neither trains models on a request, and no credentials are placed in client JavaScript. The manifest documents the workbooks required for a full Docker/PostgreSQL rebuild.
 
 ## Changes After Proposal
 
@@ -109,4 +109,4 @@ Anthropic. (n.d.). *Claude* [AI assistant]. https://claude.ai/
 
 OpenAI. (n.d.). *Codex* [AI coding assistant]. https://openai.com/codex/
 
-Development and writing tools: PostgreSQL 16, Docker, Python 3.13, Pandas, NumPy, Matplotlib, scikit-learn, FastAPI, Git, ReportLab, Anthropic Claude, and OpenAI Codex. We completed the project work; Claude and Codex assisted us in formulating the project questions and writing some of the code. We are responsible for the final content and results.
+Development and writing tools: PostgreSQL 16, Docker, Python 3.13, Pandas, NumPy, Matplotlib, scikit-learn, FastAPI, Git, GitHub Pages, ReportLab, Anthropic Claude, and OpenAI Codex. We completed the project work; Claude and Codex assisted us in formulating the project questions and writing some of the code. We are responsible for the final content and results.

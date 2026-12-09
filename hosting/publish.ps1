@@ -33,8 +33,14 @@ git push origin main
 if ($LASTEXITCODE -ne 0) { throw "git push failed" }
 
 # A custom workflow is the Pages publishing source, including for an existing site.
-gh api repos/ahmadiabubaker/nj-school-funding-observatory/pages --silent 2>$null
-if ($LASTEXITCODE -eq 0) {
+$pagesExists = $false
+try {
+    gh api repos/ahmadiabubaker/nj-school-funding-observatory/pages --silent 2>$null
+    $pagesExists = $LASTEXITCODE -eq 0
+} catch {
+    $pagesExists = $false
+}
+if ($pagesExists) {
     gh api -X PUT repos/ahmadiabubaker/nj-school-funding-observatory/pages -f build_type=workflow --silent
 } else {
     gh api -X POST repos/ahmadiabubaker/nj-school-funding-observatory/pages -f build_type=workflow --silent

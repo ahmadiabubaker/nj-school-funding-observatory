@@ -347,9 +347,11 @@ the repository's **Settings → Pages → Build and deployment → Source** to
 **GitHub Actions**, then push `main` or run the **Publish dashboard** workflow.
 The workflow rebuilds and checks the snapshot before uploading the `site/`
 artifact. `site/` is generated and is not committed. The public URL must be
-checked after deployment before it is cited as live in the report. For this
-repository, the expected Pages address is
-`https://ahmadiabubaker.github.io/nj-school-funding-observatory/`.
+checked after deployment before it is cited as live in the report. The
+GitHub Pages workflow completed successfully on 2026-12-08, and the public
+dashboard was opened at [New Jersey School Funding Observatory](https://ahmadiabubaker.github.io/nj-school-funding-observatory/).
+The account's stale custom-domain setting was removed from its user-site
+Pages configuration before this URL worked.
 
 If Git operations are blocked in an assistant sandbox, run the checked-in
 `hosting/publish.ps1` from a normal PowerShell terminal after `gh auth login
