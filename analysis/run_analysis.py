@@ -24,6 +24,7 @@ STEPS = [
     ["analysis/cohort.py"],
     ["analysis/features.py"],
     ["analysis/eda.py"],
+    ["-m", "analysis.funding_results"],
 ]
 
 

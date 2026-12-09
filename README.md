@@ -193,7 +193,7 @@ fills in any unverified `district_type` with the draft heuristic (safe to
 rerun -- it skips any row already `type_verified = TRUE`), runs official
 district-type verification, the cohort threshold assessment and exclusion
 audit, the feature-availability/retrospective-lag check, and the four
-exploratory figures.
+exploratory figures, and the fixed-district funding summary.
 
 **District-type verification** (`analysis/district_types.py`): source is
 NJDOE's own Taxpayers' Guide to Education Spending "CSG1.CSV" district-group
@@ -245,6 +245,16 @@ coverage by year; aid-per-pupil trend (NOMINAL dollars only -- no validated
 CPI series was available to this phase, stated rather than faked); 2023
 math outcome vs. low-income share colored by cohort inclusion; math outcome
 distribution by verified district type.
+
+**Funding results** (`analysis/funding_results.py`): follows the same 539
+NJDOE-verified regular operating districts with aid and audited spending in
+all fiscal years 2017-2024. It writes
+`data/audit/funding_panel_summary.csv`,
+`data/audit/funding_paired_change.json`, and
+`output/figures/funding_matched_panel_nominal.png`. All amounts are nominal;
+the aid and spending measures use different enrollment denominators and the
+aid publication editions vary. The script exits with an error if a district
+is missing an intermediate year or if duplicate district-year rows appear.
 
 **Frozen analysis contract**, recorded in `docs/decisions.md`:
 population = verified regular-operating districts meeting the frozen
@@ -314,6 +324,39 @@ saved, standardized clustering features, including student-need shares.
 
 The parser regression test runs with
 `./.venv/Scripts/python.exe -m unittest discover -s tests -v`.
+
+## Public dashboard deployment
+
+`hosting/build_static.py` builds a static copy of the dashboard from the saved
+analysis and modeling snapshots. It preserves district search, profiles,
+math-outcome trends, peer suggestions, the model table, and the illustrative
+at-risk weight control. It serves a 2.6 MB read-only JSON snapshot, so the
+public site requires neither a live database nor a paid API server. The graded
+PostgreSQL database and SQL scripts remain reproducible locally as described
+above.
+
+```powershell
+.\.venv\Scripts\python.exe -m hosting.build_static
+node hosting/verify_static.mjs
+.\.venv\Scripts\python.exe -m http.server 8766 --directory site
+```
+
+Open `http://127.0.0.1:8766/` to preview the static build. The deployment
+workflow is `.github/workflows/pages.yml`. To publish it on GitHub Pages, set
+the repository's **Settings → Pages → Build and deployment → Source** to
+**GitHub Actions**, then push `main` or run the **Publish dashboard** workflow.
+The workflow rebuilds and checks the snapshot before uploading the `site/`
+artifact. `site/` is generated and is not committed. The public URL must be
+checked after deployment before it is cited as live in the report. For this
+repository, the expected Pages address is
+`https://ahmadiabubaker.github.io/nj-school-funding-observatory/`.
+
+If Git operations are blocked in an assistant sandbox, run the checked-in
+`hosting/publish.ps1` from a normal PowerShell terminal after `gh auth login
+-h github.com`. It stages this release's files, commits them under your Git
+identity, pushes `main`, configures the Pages workflow source, and starts the
+**Publish dashboard** workflow. This requires administrator access to the
+repository. Check the workflow result and public page before citing the URL.
 
 ## What this project never does
 

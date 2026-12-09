@@ -9,4 +9,6 @@ __pycache__/
 *.pyc
 node_modules/
 tmp/
+site/
+hosted_site/
 _git_init_backup/

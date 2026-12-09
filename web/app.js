@@ -6,6 +6,7 @@ const label = (name) => ({training_mean:"Training mean",student_need_only:"Stude
 let activeCode = new URLSearchParams(location.search).get("district") || "01-0010";
 
 async function get(path) {
+  if (window.njfoStaticGet) return window.njfoStaticGet(path);
   const response = await fetch(path);
   if (!response.ok) throw new Error((await response.json().catch(() => ({}))).detail || `Request failed (${response.status})`);
   return response.json();

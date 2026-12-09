@@ -1,0 +1,30 @@
+{
+  "population": "NJDOE-verified regular operating districts with aid and spending in every fiscal year 2017-2024",
+  "districts": 539,
+  "first_fiscal_year": 2017,
+  "last_fiscal_year": 2024,
+  "aid_per_pupil": {
+    "mean_start": 4643.948430821488,
+    "mean_end": 5791.4606385186735,
+    "median_paired_change": 807.1995859601984,
+    "paired_change_q25": -385.0556822729159,
+    "paired_change_q75": 2264.152112920775,
+    "districts_increased": 385,
+    "districts_decreased": 154
+  },
+  "audited_spending_per_pupil": {
+    "mean_start": 21521.905380333952,
+    "mean_end": 30810.13172541744,
+    "median_paired_change": 8824.0,
+    "paired_change_q25": 7113.5,
+    "paired_change_q75": 10835.0,
+    "districts_increased": 536,
+    "districts_decreased": 3
+  },
+  "interpretation_limits": [
+    "All dollar amounts are nominal; no inflation adjustment was applied.",
+    "Aid is divided by fall enrollment; spending uses NJDOE's published Daily Enrollment Plus Sent Pupils denominator.",
+    "Aid uses the available publication edition for each year, including FY17 original and FY24 GBM.",
+    "These are descriptive changes, not effects of funding on outcomes."
+  ]
+}
